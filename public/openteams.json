@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25 14:06:13",
+  "generatedAt": "2026-12-02 18:51:24",
   "singleteams": [
     {
       "author": "SX SAD.",
@@ -2064,7 +2064,7 @@
       "tag": "Javi",
       "tournament": "Gdańsk Regional Championships",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "Gdańsk 冠军",
       "date": "2026-11-01",
       "codes": "1V4XVBR3Y6",
       "source": "vgchistory regional-gdansk-2027_board.json #1",
@@ -2111,6 +2111,7 @@
           "isMega": true,
           "item": "Tyranitarite",
           "ability": "Sand Stream",
+          "megaAbilityEn": "Sand Stream",
           "nature": "Jolly",
           "moves": [
             "Rock Slide",
@@ -2184,7 +2185,7 @@
       "tag": "マギカウラ",
       "tournament": "Gdańsk Regional Championships",
       "placement": "Finalist",
-      "title": "亚军",
+      "title": "Gdańsk 亚军",
       "date": "2026-11-01",
       "codes": "C8BN5AKEH8",
       "source": "vgchistory regional-gdansk-2027_board.json #2",
@@ -2304,7 +2305,7 @@
       "tag": "Animus",
       "tournament": "Puebla Regional Championships",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "Puebla 冠军",
       "date": "2026-10-25",
       "codes": "0QK4AB237U",
       "source": "vgchistory regional-puebla-2027_board.json #1",
@@ -2426,7 +2427,7 @@
       "tag": "Riopaser",
       "tournament": "Frankfurt Regional Championships",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "Frankfurt 冠军",
       "date": "2026-09-26",
       "codes": "9NNN3N8A4G",
       "source": "vgchistory regional-frankfurt-2027_board.json #1",
@@ -2545,7 +2546,7 @@
       "tag": "Apron",
       "tournament": "Frankfurt Regional Championships",
       "placement": "Finalist",
-      "title": "亚军",
+      "title": "Frankfurt 亚军",
       "date": "2026-09-26",
       "codes": "VE6L0UD1B2",
       "source": "vgchistory regional-frankfurt-2027_board.json #2",
@@ -2663,7 +2664,7 @@
       "tag": "Mev Lad",
       "tournament": "Brisbane Regional Championships",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "Brisbane 冠军",
       "date": "2026-09-26",
       "codes": "TB0C85121Q",
       "source": "vgchistory regional-brisbane-2027_board.json #1",
@@ -2784,7 +2785,7 @@
       "tag": "ck49",
       "tournament": "Baltimore Regional Championships",
       "placement": "Finalist",
-      "title": "亚军",
+      "title": "Baltimore 亚军",
       "date": "2026-09-22",
       "codes": "1PAN6UVF5B",
       "source": "vgchistory regional-baltimore-2027_board.json #2",
@@ -2905,7 +2906,7 @@
       "tag": "M-rads",
       "tournament": "Alpensee Tour #74",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "Alpensee #74 冠军",
       "date": "2026-09-10",
       "codes": "7F8MM0LD1F",
       "source": "limitless 6a7f315b5a30714095570103",
@@ -3024,7 +3025,7 @@
       "tag": "SableyeVGC",
       "tournament": "r/VGC Regulation M-C Kickoff Cup",
       "placement": "Champion",
-      "title": "冠军",
+      "title": "r/VGC M-C 冠军",
       "date": "2026-09-09",
       "codes": "U7C92RMPRT",
       "source": "limitless 6aa00639a4272c53be64abbd",
@@ -3153,9 +3154,10 @@
           "species": "Absol",
           "slug": "mega-absol-z",
           "isMega": true,
-          "item": "阿勃梭鲁进化石Z",
-          "ability": "正义之心",
-          "nature": "爽朗",
+          "item": "Absolite Z",
+          "ability": "Justified",
+          "megaAbilityEn": "Sharpness",
+          "nature": "Jolly",
           "moves": [
             "暗袭要害",
             "近身战",
@@ -3177,9 +3179,9 @@
           "species": "Indeedee",
           "slug": "indeedee-female",
           "isMega": false,
-          "item": "凸凸头盔",
-          "ability": "精神制造者",
-          "nature": "大胆",
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
           "moves": [
             "精神强念",
             "帮助",
@@ -3201,9 +3203,9 @@
           "species": "Armarouge",
           "slug": "armarouge",
           "isMega": false,
-          "item": "气势披带",
-          "ability": "碎裂铠甲",
-          "nature": "内敛",
+          "item": "Focus Sash",
+          "ability": "Weak Armor",
+          "nature": "Modest",
           "moves": [
             "铠农炮",
             "广域战力",
@@ -3225,9 +3227,10 @@
           "species": "Floette",
           "slug": "mega-floette",
           "isMega": true,
-          "item": "花叶蒂进化石",
-          "ability": "花幕",
-          "nature": "内敛",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "megaAbilityEn": "Fairy Aura",
+          "nature": "Modest",
           "moves": [
             "月亮之力",
             "魔法闪耀",
@@ -3248,13 +3251,13 @@
           "species": "Sneasler",
           "slug": "sneasler",
           "isMega": false,
-          "item": "精神种子",
-          "ability": "轻装",
-          "nature": "固执",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
           "moves": [
             "近身战",
             "击掌奇袭",
-            "致命针刺",
+            "克命爪",
             "岩崩"
           ],
           "types": [
@@ -3274,11 +3277,11 @@
           "species": "Basculegion",
           "slug": "basculegion-male",
           "isMega": false,
-          "item": "生命宝珠",
-          "ability": "适应力",
-          "nature": "固执",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
           "moves": [
-            "墓前招式",
+            "扫墓",
             "波动冲",
             "水流喷射",
             "守住"
@@ -3382,9 +3385,9 @@
           "species": "Salamence",
           "slug": "mega-salamence",
           "isMega": true,
-          "item": "暴飞龙进化石",
-          "ability": "威吓",
-          "nature": "胆小",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
           "moves": [
             "流星群",
             "巨声",
@@ -3401,15 +3404,16 @@
             "spd": 10,
             "spe": 23
           },
-          "megaAbilityEn": "飞行皮肤"
+          "megaAbilityEn": "Aerilate"
         },
         {
           "species": "Tyranitar",
           "slug": "mega-tyranitar",
           "isMega": true,
-          "item": "班基拉斯进化石",
-          "ability": "扬沙",
-          "nature": "爽朗",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "megaAbilityEn": "Sand Stream",
+          "nature": "Jolly",
           "moves": [
             "岩崩",
             "拍落",
@@ -3430,9 +3434,9 @@
           "species": "Excadrill",
           "slug": "excadrill",
           "isMega": false,
-          "item": "气势披带",
-          "ability": "拨沙",
-          "nature": "爽朗",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Jolly",
           "moves": [
             "铁头",
             "十万马力",
@@ -3453,9 +3457,9 @@
           "species": "Basculegion",
           "slug": "basculegion-female",
           "isMega": false,
-          "item": "神秘水滴",
-          "ability": "适应力",
-          "nature": "内敛",
+          "item": "Mystic Water",
+          "ability": "Adaptability",
+          "nature": "Modest",
           "moves": [
             "浊流",
             "暗影球",
@@ -3478,9 +3482,9 @@
           "species": "Tsareena",
           "slug": "tsareena",
           "isMega": false,
-          "item": "生命宝珠",
-          "ability": "女王的威严",
-          "nature": "爽朗",
+          "item": "Life Orb",
+          "ability": "Queenly Majesty",
+          "nature": "Jolly",
           "moves": [
             "强力鞭打",
             "踢倒",
@@ -3501,9 +3505,9 @@
           "species": "Corviknight",
           "slug": "corviknight",
           "isMega": false,
-          "item": "文柚果",
-          "ability": "镜甲",
-          "nature": "慎重",
+          "item": "Sitrus Berry",
+          "ability": "Mirror Armor",
+          "nature": "Careful",
           "moves": [
             "勇鸟猛攻",
             "健美",
@@ -3519,6 +3523,133 @@
             "spd": 26,
             "spe": 8
           }
+        }
+      ]
+    },
+    {
+      "player": "",
+      "tag": "",
+      "tournament": "",
+      "placement": "",
+      "title": "吃吼霸灭歌踩影队",
+      "date": "",
+      "codes": "",
+      "source": "manual",
+      "summary": "《Pokémon Champions》规则 M-D 双打娱乐向复合阴间构筑。队伍围绕三套战术模式展开：模式 1 以炽焰咆哮虎 / 轰擂金刚猩搭配（超级）耿鬼组成“踩影灭歌”抓人体系；模式 2 由耿鬼开局撒毒菱消耗，后排交由吃吼霸与平挺姿势米立龙合体组合压阵收尾，并利用极速吃吼霸与上菜的速度加成进一步放大先手压制力。吃吼霸原先配的地裂和哈欠在 Pokémon Champions 里学不到，已经换成了地震和波动冲——这两招 Pokémon Champions 可学，模式 3 由（超级）摔角鹰人对吃吼霸使用找伙伴传递无防守特性，这套地裂无限斩杀的思路在冠军里不成立。只能改成（地震 / 波动冲双本轴）",
+      "team": [
+        {
+          "species": "Hawlucha",
+          "slug": "mega-hawlucha",
+          "isMega": true,
+          "item": "Hawluchanite",
+          "ability": "Mold Breaker",
+          "megaAbilityEn": "No Guard",
+          "nature": "Jolly",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Brave Bird",
+            "Entrainment"
+          ],
+          "types": [
+            6,
+            9
+          ],
+          "note": "超级进化后获得无防守特性。通过先手对队友吃吼霸使用找伙伴，可将无防守特性传递给吃吼霸。但Pokemon champions中吃吼霸无地裂斩杀招式，故可换其他mega输出核心。"
+        },
+        {
+          "species": "Dondozo",
+          "slug": "dondozo",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Jolly",
+          "moves": [
+            "Protect",
+            "Order Up",
+            "Earthquake",
+            "Wave Crash"
+          ],
+          "types": [
+            2
+          ],
+          "note": "队伍的双重核心打手，承担模式 3（地震 / 波动冲双本轴）且上菜可额外提升速度，搭配爽朗性格能超越大量中低速敌手，配合吃剩的东西、守住与毒菱完成持久消耗与收尾。"
+        },
+        {
+          "species": "Tatsugiri-Stretchy",
+          "slug": "tatsugiri-stretchy",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Draco Meteor",
+            "Muddy Water",
+            "Helping Hand"
+          ],
+          "types": [
+            14,
+            2
+          ],
+          "note": "模式 3 后排“吃吼霸 & 米立龙”压阵收尾组合的关键成员（平挺姿势）。携带气势披带保证单卡站场容错率，胆小性格保证先手权。发号施令触发后可让吃吼霸全能力提升 2 级，且平挺姿势对应的上菜能额外赋予吃吼霸速度 +1，最大化配合爽朗吃吼霸的地震 / 波动冲先手压制。合体之外也可通过流星群、浊流输出，或使用帮助辅助队友。"
+        },
+        {
+          "species": "Gengar",
+          "slug": "mega-gengar",
+          "isMega": true,
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "megaAbilityEn": "Shadow Tag",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Toxic Spikes",
+            "Perish Song"
+          ],
+          "types": [
+            13,
+            7
+          ],
+          "note": "模式 2（踩影灭歌）与模式 3（毒菱消耗）的双栖核心。超级进化后获得踩影特性，在炽焰咆哮虎或轰擂金刚猩掩护下配合灭亡之歌与守住封锁换人，执行灭歌抓人体系；在模式 3 中则负责撒下毒菱进行场地消耗，为后排吃吼霸与米立龙合体压阵收尾铺垫血线优势。内敛性格补充暗影球的单点爆发。"
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "moves": [
+            "Protect",
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot"
+          ],
+          "types": [
+            1,
+            15
+          ],
+          "note": "重点服务于模式 2（踩影灭歌体系）的轮转支点。自大（+特防 -速度）性格搭配莲蒲果（抗斗果），在提升特耐的同时抵御高威胁格斗招式；击掌奇袭与威吓为超级耿鬼（以及模式 1 的超级摔角鹰人）争取关键行动回合，低速抛下狠话则负责稳定拖过灭歌回合或安全换上后排核心。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Occa Berry",
+          "ability": "Grassy Surge",
+          "nature": "Sassy",
+          "moves": [
+            "Protect",
+            "Fake Out",
+            "Grassy Glide",
+            "U-turn"
+          ],
+          "types": [
+            4
+          ],
+          "note": "同样主要服务于模式 2（踩影灭歌体系）的场地控制与双击掌轮转核心。青草制造者铺设青草场地，为灭歌留场单位和后排吃吼霸提供每回合回复并覆盖对手场地；巧可果（抗火果）防止被火系爆发秒杀；自大（+特防 -速度）性格保证慢速急速折返安全调度核心上场，搭配守住、击掌奇袭与青草滑梯兼顾保活与残局收割。"
         }
       ]
     }
