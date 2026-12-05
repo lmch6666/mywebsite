@@ -1,6 +1,162 @@
 {
-  "generatedAt": "2026-12-03 12:26:00",
+  "generatedAt": "2026-12-04 15:37:00",
   "singleteams": [
+    {
+      "author": "kohalvi_poke",
+      "title": "双墙大爆炸 强化清场",
+      "date": "2026-12-04",
+      "summary": "《Pokémon Champions》规则 M-D 单打「撒钉 + 双墙大爆炸 + 强化清场（壁展開）」构筑。基本选出为「铝钢桥龙 + 雷吉艾勒奇 + 最适配对局的超级进化（超级拉帝亚斯或超级具甲武者）」。常规流程由结实红牌铝钢桥龙首发撒隐形岩并利用吼叫/高威力技能打乱节奏与退场，随后雷吉艾勒奇上场铺设反射壁与光墙并使用大爆炸退场，最后交由双墙掩护下的超级进化核心（或高速移动幽尾玄鱼）完成强化推队。当对手拥有雷丘或雷吉艾勒奇时改派天蝎王首发抢占对位优势，面对受向耐久队伍或需要额外铺钉时也可用天蝎王撒菱消耗。",
+      "codes": "A3QFNGSBMR",
+      "team": [
+        {
+          "species": "Latias",
+          "slug": "mega-latias",
+          "isMega": true,
+          "item": "Latiasite",
+          "ability": "Levitate",
+          "megaAbilityEn": "Levitate",
+          "nature": "Timid",
+          "evs": {
+            "hp": 32,
+            "def": 1,
+            "spa": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Mist Ball",
+            "Aura Sphere",
+            "Calm Mind",
+            "Recover"
+          ],
+          "types": [
+            14,
+            10
+          ],
+          "note": "队伍的特攻向超级进化清场核心。在雷吉艾勒奇铺设的双墙与队友撒下的钉子掩护下，通过冥想与自我再生稳步强化并回复血线。胆小满 HP 满速配置兼顾优秀综合耐久与先手压制力，薄雾球提供稳定超能本系输出，波导弹则用于补充对钢和恶属性盲点的打击面。"
+        },
+        {
+          "species": "Golisopod",
+          "slug": "mega-golisopod",
+          "isMega": true,
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "megaAbilityEn": "Tough Claws",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 31,
+            "atk": 32,
+            "spe": 3
+          },
+          "moves": [
+            "Leech Life",
+            "Aqua Jet",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "types": [
+            11,
+            16
+          ],
+          "note": "队伍的物理向超级进化清场核心。进化后转为虫/钢属性并获得硬爪特性，在双墙掩护下通过剑舞强化攻击后，可凭借硬爪加成的吸血实现高输出与续航，再搭配水流喷射与突袭双先制强力收割残局（隐形岩和撒菱压低血线后极具统治力）。拉了 3 点速度微调内战同速。"
+        },
+        {
+          "species": "Regieleki",
+          "slug": "regieleki",
+          "isMega": false,
+          "item": "Light Clay",
+          "ability": "Transistor",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 28,
+            "atk": 32,
+            "def": 1,
+            "spe": 5
+          },
+          "moves": [
+            "Supercell Slam",
+            "Explosion",
+            "Reflect",
+            "Light Screen"
+          ],
+          "types": [
+            3
+          ],
+          "note": "基本选出的关键衔接手。携带光之黏土负责铺设 8 回合反射壁与光墙，随后使用大爆炸造成巨额伤害并主动退场，让后排超级进化核心或幽尾玄鱼无伤上场强化。固执满攻（167）配合电晶体赋予闪电强袭可观的单点爆发（即便落空半血反伤也有助于主动退场），28 点 HP 提高双墙开出率，225 速度已快过绝大多数常规高速手。"
+        },
+        {
+          "species": "Gliscor",
+          "slug": "gliscor",
+          "isMega": false,
+          "item": "Toxic Orb",
+          "ability": "Poison Heal",
+          "nature": "Careful",
+          "evs": {
+            "hp": 27,
+            "def": 7,
+            "spd": 32
+          },
+          "moves": [
+            "Earthquake",
+            "Protect",
+            "Stealth Rock",
+            "Spikes"
+          ],
+          "types": [
+            8,
+            9
+          ],
+          "note": "针对性首发与反受队核心。当对手队伍中存在雷丘和雷吉艾勒奇时优先作为初手拦截电系；面对受向耐久宝可梦较多或需要铺设撒菱的对局时也常选出。慎重满特防配合剧毒宝珠剧毒疗愈与守住极具磨血续航能力，同时携带隐形岩与撒菱双钉，搭配地震保持对地面弱点目标的压力。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-male",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "def": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Wave Crash",
+            "Last Respects",
+            "Aqua Jet",
+            "Agility"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "note": "除双 Mega 外的另一位壁后终结手（雄性）。在铝钢桥龙倒下且雷吉艾勒奇大爆炸退场后登场，扫墓威力直接拉满至 150，配合适应力与生命宝珠爆发极高；双墙掩护下开出高速移动即可超车全场，波动冲与先制水流喷射进一步确保推队稳定性。"
+        },
+        {
+          "species": "Archaludon",
+          "slug": "archaludon",
+          "isMega": false,
+          "item": "Red Card",
+          "ability": "Sturdy",
+          "nature": "Modest",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Draco Meteor",
+            "Steel Beam",
+            "Roar",
+            "Stealth Rock"
+          ],
+          "types": [
+            16,
+            14
+          ],
+          "note": "基本选出的首发起点。结实特性保证至少一次行动机会稳定撒出隐形岩，红牌能够强行打断对手的强化或逼迫替换；后续可按吼叫配合隐形岩蹭血并破除起点，或直接用内敛满特攻（194）的流星群与铁蹄光线制造高额伤害并顺势自残退场，无缝衔接雷吉艾勒奇开墙。"
+        }
+      ]
+    },
     {
       "author": "SX SAD.",
       "title": "超级狠辣椒 平衡",
@@ -1614,6 +1770,329 @@
     }
   ],
   "doubleteams": [
+    {
+      "player": "ちゃぐま",
+      "tag": "ちゃぐま",
+      "tournament": "",
+      "placement": "",
+      "title": "龙钢妖 双核骨架",
+      "date": "2026-12-04",
+      "codes": "0TU3VN1DQR",
+      "source": "manual",
+      "summary": "《Pokémon Champions》规则 M-D 双打平衡强攻构筑，围绕超级戟脊龙为核心，搭配雷吉艾勒奇（磁铁+电网+刺耳声）、仙子伊布（妖精之羽+哈欠）、席多蓝恩（抗地果）、气势披带幽尾玄鱼（雄性）与突击背心轰擂金刚猩组成极具联防与收割压制力的「龙/钢/妖 + 火/水/草」双核骨架。全队拥有冰砾、水流喷射、青草滑梯、击掌奇袭与电光一闪等大量先制手段，配合雷吉艾勒奇的电网控速与刺耳声大幅降防，可将超级戟脊龙、幽尾玄鱼与轰擂金刚猩的物理斩杀线放大到极高水准。",
+      "team": [
+        {
+          "species": "Baxcalibur",
+          "slug": "mega-baxcalibur",
+          "isMega": true,
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "megaAbilityEn": "Thermal Exchange",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 25,
+            "atk": 15,
+            "def": 2,
+            "spe": 24
+          },
+          "moves": [
+            "Ice Shard",
+            "Glaive Rush",
+            "High Horsepower",
+            "Protect"
+          ],
+          "types": [
+            14,
+            5
+          ],
+          "note": "队伍的核心超级进化王牌。进化后物攻与综合耐久大幅跃升并保留热交换特性免疫灼伤。配置上兼具较高 HP（215）与 131 速度（超过内敛满速席多蓝恩的 129），依靠巨剑突击打出爆发伤害，冰砾既能先制收割也可在巨剑突击后抢先手规避副作用，十万马力避开己方青草场地减半影响，稳稳打击席多蓝恩等钢系对手。"
+        },
+        {
+          "species": "Regieleki",
+          "slug": "regieleki",
+          "isMega": false,
+          "item": "Magnet",
+          "ability": "Transistor",
+          "nature": "Modest",
+          "evs": {
+            "hp": 30,
+            "def": 11,
+            "spa": 20,
+            "spd": 1,
+            "spe": 4
+          },
+          "moves": [
+            "Thunderbolt",
+            "Electroweb",
+            "Screech",
+            "Protect"
+          ],
+          "types": [
+            3
+          ],
+          "note": "队伍的控速与破防引擎。采取重耐久（185 HP / 81 防御）与内敛特攻配置，224 速度已足够压制常规满速 150 速梯队，并依靠磁铁与电晶体维持十万伏特和电网的压制力。亮点在于携带了刺耳声，能极高速先手削弱敌方 2 级防御，直接掩护超级戟脊龙、幽尾玄鱼或轰擂金刚猩完成一击秒杀。"
+        },
+        {
+          "species": "Sylveon",
+          "slug": "sylveon",
+          "isMega": false,
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "evs": {
+            "hp": 11,
+            "def": 31,
+            "spa": 20,
+            "spe": 4
+          },
+          "moves": [
+            "Hyper Voice",
+            "Quick Attack",
+            "Yawn",
+            "Protect"
+          ],
+          "types": [
+            17
+          ],
+          "note": "队伍的妖精属性中坚与控场手。能力点几乎拉满防御（116）并兼顾 181 HP 与 165 特攻，显著提升对抗物理打手时的生存率。妖精皮肤搭配妖精之羽强化巨声的范围输出与电光一闪的先制补刀，哈欠则负责逼迫对手换人或拖出睡着惩罚。"
+        },
+        {
+          "species": "Heatran",
+          "slug": "heatran",
+          "isMega": false,
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "evs": {
+            "hp": 27,
+            "def": 20,
+            "spa": 10,
+            "spd": 3,
+            "spe": 6
+          },
+          "moves": [
+            "Heat Wave",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ],
+          "types": [
+            1,
+            16
+          ],
+          "note": "队伍的核心火/钢防御支点。极高 HP（193）与物防（146）配合抗地果与轰擂金刚猩的青草场地，使其极难被物理突破；引火特性与超级戟脊龙、轰擂金刚猩形成极佳联防，稳定处理敌方妖精、钢与火系输出，热风、加农光炮与大地之力覆盖面十分扎实。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-male",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "evs": {
+            "atk": 32,
+            "def": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Liquidation",
+            "Last Respects",
+            "Aqua Jet",
+            "Protect"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "note": "队伍的残局收割王牌（雄性）。爽朗满攻满速（143）配合气势披带保证极高的残局翻盘下限，在雷吉艾勒奇电网降速与刺耳声破防的配合下，适应力加成的流水裂破、扫墓与先制水流喷射具备极强的清场威力。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 18,
+            "atk": 31,
+            "spd": 16,
+            "spe": 1
+          },
+          "moves": [
+            "Wood Hammer",
+            "High Horsepower",
+            "Grassy Glide",
+            "Fake Out"
+          ],
+          "types": [
+            4
+          ],
+          "note": "队伍的场地控制与轮转支点。突击背心搭配青草场地为席多蓝恩和超级戟脊龙提供宝贵续航并削弱敌方地震；攻防兼顾的 193 HP / 193 攻击配比使木槌与青草滑梯威胁十足，击掌奇袭掩护队友施压，十万马力针对席多蓝恩及电系目标。"
+        }
+      ]
+    },
+    {
+      "player": "panda",
+      "tag": "Justin Tang",
+      "tournament": "",
+      "placement": "",
+      "title": "铁三角 顺风强攻",
+      "date": "2026-12-04",
+      "codes": "CJUBVVNSJL",
+      "source": "manual",
+      "summary": "规则 M-D 双打 12 胜 0 败直冲大师球段位（Rank 4）。队伍以「雷吉铎拉戈 + 赛富豪 + 轰擂金刚猩」为核心铁三角展开构筑：由气势披带风妖精提供先制顺风控速，支援生命宝珠雷吉铎拉戈打出高威力巨龙威能，讲究眼镜赛富豪联防妖精与冰系并补充范围爆发；超级喷火龙Y 与白色香草大狃拉负责清除席多蓝恩、仆刀将军及高耐久妖精等关键阻碍，后排突击背心轰擂金刚猩则充当全队的防御缓冲与击掌奇袭支点。常见选出为风妖精搭配雷吉铎拉戈或赛富豪直接顺风强攻，面对高耐久妖精与钢系阵容时则启用大狃拉或超级喷火龙Y 率先破局。",
+      "team": [
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "evs": {
+            "def": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Dragon Energy",
+            "Protect"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍铁三角之一与绝对爆发核心。龙颚特性配合生命宝珠令满血巨龙威能具备极强的推队能力，流星群可强行突破高耐久喷火龙等目标，大地之力则能一击解决席多蓝恩等钢属性威胁。胆小满速（145）既可压制固执洗翠风速狗与爽朗戟脊龙，也能在顺风下超越固执泼沙龙头地鼠。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Modest",
+          "evs": {
+            "hp": 28,
+            "def": 14,
+            "spa": 3,
+            "spe": 21
+          },
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Scorching Sands",
+            "Protect"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的超级进化核心与晴天破钢手。日照特性大幅强化热风与火系气象球，压制钢系防线并夺回雨天控制权；第四招选择热沙大地专门狙杀环境热门席多蓝恩。能力点重点强化物理耐久（181 HP / 112 防御），提升岩崩抗性并可大概率吃下黑色眼镜仆刀将军 +2 突袭，141 速度在顺风下足以超车固执沙暴龙头地鼠。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "evs": {
+            "hp": 27,
+            "def": 9,
+            "spa": 17,
+            "spd": 1,
+            "spe": 12
+          },
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Power Gem",
+            "Trick"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "队伍铁三角之一。完美联防雷吉铎拉戈畏惧的妖精、冰属性攻击并封锁敌方大狃拉。能力点采取重耐久配比（189 HP / 124 防御）可稳定吃下烈咬陆鲨地震等重击，187 特攻踩中性格增幅点，116 速度可在顺风下配合围巾对位抢先手。力量宝石可秒杀超级喷火龙Y，戏法则用于限制空间手或锁死仆刀将军的突袭。"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 20,
+            "spe": 30
+          },
+          "moves": [
+            "Close Combat",
+            "Rock Tomb",
+            "Gunk Shot",
+            "Protect"
+          ],
+          "types": [
+            6,
+            7
+          ],
+          "note": "队伍的破盾利器与顺风内战对策手。近身战负责重创仆刀将军与席多蓝恩，垃圾射击则能直接秒杀针对剋命爪拉过耐久的永恒之花花叶蒂、仙子伊布等妖精，为雷吉铎拉戈扫清障碍。白色香草除抵消近身战降防与威吓外，还能在吃到雷吉艾勒奇电网时瞬间消除降速并触发轻装翻倍提速；岩石封锁兼顾打喷火龙与副控速。170 速度比满速爽朗烈咬陆鲨快 1 点，187 攻击踩中增幅阈值。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Encore",
+            "Protect"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "全队进攻运转的速度引擎。恶作剧之心搭配气势披带保证开出顺风，赋予雷吉铎拉戈、内敛赛富豪与超级喷火龙Y 稳定的先手权；先制再来一次可以有效惩罚对手守住、变化技并在顺风内战中抢占先机，月亮之力则提供稳定的妖精系压制。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 32,
+            "atk": 15,
+            "spd": 6,
+            "spe": 13
+          },
+          "moves": [
+            "Wood Hammer",
+            "High Horsepower",
+            "Grassy Glide",
+            "Fake Out"
+          ],
+          "types": [
+            4
+          ],
+          "note": "队伍铁三角之一与后排防御中枢。突击背心配合 207 HP 与青草场地为偏脆的强攻阵容提供关键的联防缓冲，通过击掌奇袭与青草滑梯协助重夺局面控制权。放弃急速折返以免轮转时让风妖精破披带或令雷吉铎拉戈损血，改带十万马力兼顾对席多蓝恩等钢系的打击面；176 攻击踩中增幅点，118 速度恰好超越满速内敛大嘴鸥。"
+        }
+      ]
+    },
     {
       "player": "Brian",
       "tag": "Brian",
