@@ -1770,6 +1770,1239 @@
     }
   ],
   "doubleteams": [
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Froslass + Heatran（M-D 天梯 30 队第 2 套）。以规则 M-D 超级雪妖女（降雪特性）为核心的雪天极光幕平衡构筑。超级雪妖女开局铺雪并开启极光幕抬高全队坦度，同时打出 100% 必中双体暴风雪；在极光幕与青草场地双层减伤回复掩护下，冥想西狮海壬、生命宝珠席多蓝恩与讲究围巾烈咬陆鲨形成极强的攻防压制，雷吉艾勒奇提供气势披带电网控速与灵活游击。",
+        "team": [
+          {
+            "species": "Froslass",
+            "slug": "mega-froslass",
+            "isMega": true,
+            "item": "Froslassite",
+            "ability": "Cursed Body",
+            "megaAbilityEn": "Snow Warning",
+            "nature": "Modest",
+            "evs": {
+              "hp": 19,
+              "def": 2,
+              "spa": 24,
+              "spd": 3,
+              "spe": 18
+            },
+            "moves": [
+              "Blizzard",
+              "Shadow Ball",
+              "Aurora Veil",
+              "Protect"
+            ],
+            "types": [
+              5,
+              13
+            ],
+            "note": "队伍的核心雪天发动器与开墙手。进化后获得降雪特性，配合极光幕大幅降低全队所受伤害，同时自身享受雪天 1.5 倍防御加成并稳定输出必中双体暴风雪与本系暗影球。"
+          },
+          {
+            "species": "Regieleki",
+            "slug": "regieleki",
+            "isMega": false,
+            "item": "Focus Sash",
+            "ability": "Transistor",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Thunderbolt",
+              "Volt Switch",
+              "Electroweb",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "队伍的高速控速支点。气势披带保证至少一次行动机会，利用电网群体减速掩护队友，伏特替换在抢占输出的同时安全换上轰擂金刚猩或西狮海壬。"
+          },
+          {
+            "species": "Garchomp",
+            "slug": "garchomp",
+            "isMega": false,
+            "item": "Choice Scarf",
+            "ability": "Rough Skin",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 14,
+              "atk": 20,
+              "spe": 32
+            },
+            "moves": [
+              "Dragon Claw",
+              "Stomping Tantrum",
+              "Rock Slide",
+              "Poison Jab"
+            ],
+            "types": [
+              14,
+              8
+            ],
+            "note": "讲究围巾高速物理收割手。放弃地震改带跺脚以完美兼容己方轰擂金刚猩的青草场地，毒击补充对妖精及草属性对手的打击面。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Grassy Glide",
+              "Wood Hammer",
+              "U-turn",
+              "Fake Out"
+            ],
+            "types": [
+              4
+            ],
+            "note": "与席多蓝恩、西狮海壬组成经典火水草联防核心。击掌奇袭协助超级雪妖女开出极光幕，急速折返配合青草场地提供顺畅轮转与续航。"
+          },
+          {
+            "species": "Primarina",
+            "slug": "primarina",
+            "isMega": false,
+            "item": "Leftovers",
+            "ability": "Liquid Voice",
+            "nature": "Modest",
+            "evs": {
+              "hp": 26,
+              "def": 3,
+              "spa": 14,
+              "spe": 23
+            },
+            "moves": [
+              "Hyper Voice",
+              "Moonblast",
+              "Calm Mind",
+              "Protect"
+            ],
+            "types": [
+              2,
+              17
+            ],
+            "note": "壁后强化核心。在极光幕与青草场地双重保护下安全使用冥想，配合吃剩的东西与湿润之声巨声实现滚雪球式清场。"
+          },
+          {
+            "species": "Heatran",
+            "slug": "heatran",
+            "isMega": false,
+            "item": "Life Orb",
+            "ability": "Flash Fire",
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Heat Wave",
+              "Flash Cannon",
+              "Earth Power",
+              "Protect"
+            ],
+            "types": [
+              1,
+              16
+            ],
+            "note": "胆小满速生命宝珠输出型席多蓝恩。完美联防雪妖女惧怕的火、钢系招式，在双墙或电网掩护下拥有极高的双本与大地之力伤害。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Froslass / Mega Salamence - Tailwind（M-D 天梯 30 队第 3 套）。围绕替身熔岩风暴席多蓝恩与“超级雪妖女 / 超级暴飞龙”双 Mega 轴构建的攻守兼备构筑。面对适合慢速拉扯的对局可选出雪妖女开极光幕掩护席多蓝恩替身消耗；需要抢占先手强攻时则切换胆小顺风超级暴飞龙，配合神秘水滴雄性幽尾玄鱼与白色香草大狃拉快速终结比赛。",
+        "team": [
+          {
+            "species": "Heatran",
+            "slug": "heatran",
+            "isMega": false,
+            "item": "Leftovers",
+            "ability": "Flash Fire",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Magma Storm",
+              "Earth Power",
+              "Substitute",
+              "Protect"
+            ],
+            "types": [
+              1,
+              16
+            ],
+            "note": "队伍的特色替身抓人核心。借助极光幕或轰擂金刚猩的击掌奇袭掩护抢出替身，利用熔岩风暴的回合末束缚扣血配合吃剩的东西强行突破联防。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Life Orb",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "High Horsepower",
+              "Fake Out"
+            ],
+            "types": [
+              4
+            ],
+            "note": "携带生命宝珠的高火力轰擂金刚猩。保留击掌奇袭与青草场地掩护席多蓝恩和暴飞龙的同时，大幅拔高木槌与先制青草滑梯的斩杀线。"
+          },
+          {
+            "species": "Froslass",
+            "slug": "mega-froslass",
+            "isMega": true,
+            "item": "Froslassite",
+            "ability": "Cursed Body",
+            "megaAbilityEn": "Snow Warning",
+            "nature": "Modest",
+            "evs": {
+              "hp": 19,
+              "def": 2,
+              "spa": 24,
+              "spd": 3,
+              "spe": 18
+            },
+            "moves": [
+              "Blizzard",
+              "Shadow Ball",
+              "Aurora Veil",
+              "Protect"
+            ],
+            "types": [
+              5,
+              13
+            ],
+            "note": "队伍的双 Mega 之一。凭借降雪 + 极光幕为替身席多蓝恩和白色香草大狃拉提供绝佳保护，必中暴风雪也能有效压制草系与龙系对手。"
+          },
+          {
+            "species": "Sneasler",
+            "slug": "sneasler",
+            "isMega": false,
+            "item": "White Herb",
+            "ability": "Unburden",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Fake Out",
+              "Close Combat",
+              "Gunk Shot",
+              "Protect"
+            ],
+            "types": [
+              6,
+              7
+            ],
+            "note": "全队第二击掌奇袭手与核心破盾位。近身战消耗白色香草触发轻装后拥有极高速度，与轰擂金刚猩构成双先制干扰网，垃圾射击负责清理妖精。"
+          },
+          {
+            "species": "Salamence",
+            "slug": "mega-salamence",
+            "isMega": true,
+            "item": "Salamencite",
+            "ability": "Intimidate",
+            "megaAbilityEn": "Aerilate",
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Hyper Voice",
+              "Draco Meteor",
+              "Protect",
+              "Tailwind"
+            ],
+            "types": [
+              14,
+              9
+            ],
+            "note": "队伍的双 Mega 之一与顺风引擎。进化前利用威吓降攻，进化后凭借飞行皮肤巨声打出高威力群体飞行伤害，同时可亲手开出顺风带动席多蓝恩和幽尾玄鱼。"
+          },
+          {
+            "species": "Basculegion",
+            "slug": "basculegion",
+            "isMega": false,
+            "item": "Mystic Water",
+            "ability": "Adaptability",
+            "nature": "Adamant",
+            "evs": {
+              "atk": 32,
+              "def": 2,
+              "spe": 32
+            },
+            "moves": [
+              "Wave Crash",
+              "Last Respects",
+              "Aqua Jet",
+              "Protect"
+            ],
+            "types": [
+              2,
+              13
+            ],
+            "note": "残局清场打手（雄性）。神秘水滴配合适应力大幅拉升波动冲与先制水流喷射的即时火力，残局扫墓具备极强的收割能力。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Floette / Mega Raichu（M-D 天梯 30 队第 4 套）。极具特色的“青草种子铁壁雷吉洛克 + 超级花叶蒂 / 超级雷丘Y”双 Mega 平衡队。核心利用轰擂金刚猩青草场地触发雷吉洛克青草种子配合铁壁扑击强化；或者由避雷针/超级无防守雷丘Y 配合击掌奇袭与必中电磁炮、真气弹打强控，再由妖精气场超级花叶蒂与气势披带幽尾玄鱼完成收割。",
+        "team": [
+          {
+            "species": "Regirock",
+            "slug": "regirock",
+            "isMega": false,
+            "item": "Grassy Seed",
+            "ability": "Clear Body",
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "def": 32,
+              "spd": 2
+            },
+            "moves": [
+              "Rock Slide",
+              "Body Press",
+              "Protect",
+              "Iron Defense"
+            ],
+            "types": [
+              12
+            ],
+            "note": "队伍的物理强化要塞。恒净之躯免疫威吓，搭配轰擂金刚猩出场即刻触发青草种子防御 +1，再衔接铁壁后可凭借扑击输出惊人伤害，青草场地还能提供每回合回复。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Fake Out",
+              "U-turn",
+              "Grassy Glide",
+              "Wood Hammer"
+            ],
+            "types": [
+              4
+            ],
+            "note": "雷吉洛克的必选搭档。开局铺出青草场地触发青草种子并削弱地震伤害，通过击掌奇袭与急速折返为花叶蒂和雷吉洛克创造强化回合。"
+          },
+          {
+            "species": "Floette-Eternal",
+            "slug": "mega-floette",
+            "isMega": true,
+            "item": "Floettite",
+            "ability": "Flower Veil",
+            "megaAbilityEn": "Fairy Aura",
+            "nature": "Modest",
+            "evs": {
+              "hp": 28,
+              "def": 1,
+              "spa": 5,
+              "spe": 32
+            },
+            "moves": [
+              "Moonblast",
+              "Draining Kiss",
+              "Calm Mind",
+              "Protect"
+            ],
+            "types": [
+              17
+            ],
+            "note": "队伍的双 Mega 核心之一（永恒之花）。进化后获得妖精气场强化自身与场上妖精威力，借助冥想提升特攻特防后，月亮之力爆发极高、吸取之吻提供夸张吸血续航。"
+          },
+          {
+            "species": "Incineroar",
+            "slug": "incineroar",
+            "isMega": false,
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "nature": "Careful",
+            "evs": {
+              "hp": 32,
+              "def": 14,
+              "spd": 20
+            },
+            "moves": [
+              "Fake Out",
+              "Flare Blitz",
+              "Parting Shot",
+              "Throat Chop"
+            ],
+            "types": [
+              1,
+              15
+            ],
+            "note": "与轰擂金刚猩组成经典的威吓击掌双轮转轴，抛下狠话进一步削弱对手双攻，掩护花叶蒂与雷吉洛克安全展开。"
+          },
+          {
+            "species": "Basculegion",
+            "slug": "basculegion",
+            "isMega": false,
+            "item": "Focus Sash",
+            "ability": "Adaptability",
+            "nature": "Adamant",
+            "evs": {
+              "atk": 32,
+              "def": 2,
+              "spe": 32
+            },
+            "moves": [
+              "Last Respects",
+              "Liquidation",
+              "Aqua Jet",
+              "Protect"
+            ],
+            "types": [
+              2,
+              13
+            ],
+            "note": "队伍的残局收割位（雄性）。气势披带保障单兵作战能力，未 Mega 的雷丘避雷针可替其吸收电系威胁，残局靠适应力扫墓与水流喷射终结比赛。"
+          },
+          {
+            "species": "Raichu",
+            "slug": "mega-raichu-y",
+            "isMega": true,
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "megaAbilityEn": "No Guard",
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 11,
+              "spe": 23
+            },
+            "moves": [
+              "Zap Cannon",
+              "Fake Out",
+              "Focus Blast",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "极具特色的控场与反制型 Mega 核心。进化前凭借避雷针护航水系与电系联防；进化后变为无防守特性，使电磁炮变成 100% 必中麻痹高伤技，真气弹也能 100% 精准狙击钢与恶系目标。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Camerupt / Mega Raichu - Trick Room（M-D 天梯 30 队第 5 套）。以奇麒麟的尾甲反先制戏法空间为起点，配合强行超级喷火驼与冷静冥想西狮海壬打出空间重炮压制；后备配置了携带模仿香草与 DD金钩臂（专门针对吃吼霸强化体系）的慢速炽焰咆哮虎、突击背心轰擂金刚猩，以及用于非空间对局的高速击掌控制手超级雷丘Y。",
+        "team": [
+          {
+            "species": "Farigiraf",
+            "slug": "farigiraf",
+            "isMega": false,
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "nature": "Calm",
+            "evs": {
+              "hp": 23,
+              "def": 20,
+              "spa": 2,
+              "spd": 20,
+              "spe": 1
+            },
+            "moves": [
+              "Psychic",
+              "Trick Room",
+              "Protect",
+              "Helping Hand"
+            ],
+            "types": [
+              0,
+              10
+            ],
+            "note": "空间启动核心。尾甲特性直接封锁对手的击掌奇袭与先制收割，混耐配比搭配文柚果稳健开出戏法空间，随后以帮助放大超级喷火驼或西狮海壬的爆发。"
+          },
+          {
+            "species": "Primarina",
+            "slug": "primarina",
+            "isMega": false,
+            "item": "Leftovers",
+            "ability": "Liquid Voice",
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "moves": [
+              "Hyper Voice",
+              "Moonblast",
+              "Calm Mind",
+              "Protect"
+            ],
+            "types": [
+              2,
+              17
+            ],
+            "note": "空间下的核心水/妖特攻手。冷静性格最大化空间先手权与特攻火力，与超级喷火驼形成极佳的水火互补，冥想配合吃剩的东西兼具突破与续航。"
+          },
+          {
+            "species": "Incineroar",
+            "slug": "incineroar",
+            "isMega": false,
+            "item": "Mirror Herb",
+            "ability": "Intimidate",
+            "nature": "Relaxed",
+            "evs": {
+              "hp": 31,
+              "def": 21,
+              "spd": 14
+            },
+            "moves": [
+              "Flare Blitz",
+              "Fake Out",
+              "Parting Shot",
+              "Darkest Lariat"
+            ],
+            "types": [
+              1,
+              15
+            ],
+            "note": "针对强化体系的奇兵轮转手。悠闲减速度性格适配戏法空间；模仿香草可复制对手吃吼霸合体或剑舞/冥想的强化效果，DD金钩臂更能直接无视防御提升打穿铁壁与发号施令。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "Fake Out",
+              "U-turn"
+            ],
+            "types": [
+              4
+            ],
+            "note": "常规联防支点。击掌奇袭掩护奇麒麟开空间，青草场地削弱敌方地震以保护超级喷火驼与超级雷丘Y，同时兼顾对抗水系与地面弱点。"
+          },
+          {
+            "species": "Camerupt",
+            "slug": "mega-camerupt",
+            "isMega": true,
+            "item": "Cameruptite",
+            "ability": "Magma Armor",
+            "megaAbilityEn": "Sheer Force",
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "def": 2,
+              "spa": 32
+            },
+            "moves": [
+              "Heat Wave",
+              "Ancient Power",
+              "Earth Power",
+              "Protect"
+            ],
+            "types": [
+              1,
+              8
+            ],
+            "note": "队伍的主力空间 Mega 炮台。冷静低速满 HP 满特攻，进化后凭借强行特性将热风、大地之力与原始之力的威力全部提升 1.3 倍，在空间下对钢、火、飞行目标具有毁灭性打击。"
+          },
+          {
+            "species": "Raichu",
+            "slug": "mega-raichu-y",
+            "isMega": true,
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "megaAbilityEn": "No Guard",
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 11,
+              "spe": 23
+            },
+            "moves": [
+              "Zap Cannon",
+              "Focus Blast",
+              "Fake Out",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "队伍的双 Mega 备选与高速干扰轴。进化前用避雷针保护西狮海壬，击掌奇袭辅助开空间；在不便开空间的对局中可由自己超进化触发无防守，打出 100% 必中电磁炮与真气弹。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Froslass + Heatran（M-D 天梯 30 队第 6 套）。相比第 2 套更偏重纯进攻爆发的极光幕体系：超级雪妖女开局降雪并开启极光幕抬升全队耐久，雷吉艾勒奇负责气势披带电网控速与游击，突击背心轰擂金刚猩配合吃剩的东西席多蓝恩稳固联防，为壁后的生命宝珠雷吉铎拉戈与白色香草大狃拉创造安全的范围清场环境。",
+        "team": [
+          {
+            "species": "Regieleki",
+            "slug": "regieleki",
+            "isMega": false,
+            "item": "Focus Sash",
+            "ability": "Transistor",
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "Volt Switch",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "胆小满速极速控速手。依靠电网群体减速压制对手双核，方便中速的雷吉铎拉戈、席多蓝恩与雪妖女先手输出，伏特替换灵活轮转。"
+          },
+          {
+            "species": "Froslass",
+            "slug": "mega-froslass",
+            "isMega": true,
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "megaAbilityEn": "Snow Warning",
+            "nature": "Modest",
+            "evs": {
+              "hp": 19,
+              "def": 2,
+              "spa": 24,
+              "spd": 3,
+              "spe": 18
+            },
+            "moves": [
+              "Blizzard",
+              "Shadow Ball",
+              "Aurora Veil",
+              "Protect"
+            ],
+            "types": [
+              5,
+              13
+            ],
+            "note": "队伍的核心雪天开墙手。进化后获得降雪特性，保证暴风雪必中并开启极光幕保护生命宝珠雷吉铎拉戈的血线，自身也可在雪天提升物理耐久。"
+          },
+          {
+            "species": "Heatran",
+            "slug": "heatran",
+            "isMega": false,
+            "item": "Leftovers",
+            "ability": "Flash Fire",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Heat Wave",
+              "Flash Cannon",
+              "Earth Power",
+              "Protect"
+            ],
+            "types": [
+              1,
+              16
+            ],
+            "note": "极光幕掩护下的核心火/钢输出手。吃剩的东西配合青草场地续航极佳，内敛满特攻热风与加农光炮专职扫清挡住雷吉铎拉戈的钢与妖精目标。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "Fake Out",
+              "High Horsepower"
+            ],
+            "types": [
+              4
+            ],
+            "note": "队伍的防御支点与场地核心。击掌奇袭掩护雪妖女开极光幕或雷吉铎拉戈出手，十万马力补充对席多蓝恩等钢系的打击。"
+          },
+          {
+            "species": "Regidrago",
+            "slug": "regidrago",
+            "isMega": false,
+            "item": "Life Orb",
+            "ability": "Dragon's Maw",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Dragon Energy",
+              "Draco Meteor",
+              "Earth Power",
+              "Protect"
+            ],
+            "types": [
+              14
+            ],
+            "note": "内敛满特攻极致爆发核心。在极光幕减伤和电网控速的双重辅助下，能够安稳保住高血线连续轰出巨龙威能。"
+          },
+          {
+            "species": "Sneasler",
+            "slug": "sneasler",
+            "isMega": false,
+            "item": "White Herb",
+            "ability": "Unburden",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Fake Out",
+              "Close Combat",
+              "Gunk Shot",
+              "Protect"
+            ],
+            "types": [
+              6,
+              7
+            ],
+            "note": "第二击掌奇袭手兼妖精/钢系破盾核心。垃圾射击秒杀高耐久妖精为雷吉铎拉戈开路，白色香草触发轻装后成为残局一速收割手。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Salamence / Mega Raichu - Tailwind（M-D 天梯 30 队第 7 套）。配置了三只击掌奇袭手（超级雷丘Y、大狃拉、轰擂金刚猩）的高控场强攻队。依靠高频击掌轮转为替身熔岩风暴席多蓝恩、冥想西狮海壬争取无伤展开回合；双 Mega 方面既可用胆小顺风超级暴飞龙强压范围伤害，也可用无防守超级雷丘Y 以必中电磁炮和真气弹打强控与破钢。",
+        "team": [
+          {
+            "species": "Salamence",
+            "slug": "mega-salamence",
+            "isMega": true,
+            "item": "Salamencite",
+            "ability": "Intimidate",
+            "megaAbilityEn": "Aerilate",
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Hyper Voice",
+              "Draco Meteor",
+              "Tailwind",
+              "Protect"
+            ],
+            "types": [
+              14,
+              9
+            ],
+            "note": "队伍的主要高速 Mega 核心与顺风发动器。进化前靠威吓削弱物攻，进化后凭借飞行皮肤巨声打出高威力群体输出，同时兼顾顺风控速。"
+          },
+          {
+            "species": "Heatran",
+            "slug": "heatran",
+            "isMega": false,
+            "item": "Shuca Berry",
+            "ability": "Flash Fire",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Magma Storm",
+              "Earth Power",
+              "Substitute",
+              "Protect"
+            ],
+            "types": [
+              1,
+              16
+            ],
+            "note": "抗地果替身熔岩风暴配置。在三击掌轮转的强力掩护下非常容易抢出替身，配合熔岩风暴锁人耗血极其难缠。"
+          },
+          {
+            "species": "Raichu",
+            "slug": "mega-raichu-y",
+            "isMega": true,
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "megaAbilityEn": "No Guard",
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 11,
+              "spe": 23
+            },
+            "moves": [
+              "Zap Cannon",
+              "Focus Blast",
+              "Fake Out",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "队伍的双 Mega 备选。进化前避雷针保护西狮海壬与暴飞龙，进化后无防守使电磁炮与真气弹必中，兼顾高伤害、麻痹控速与击掌奇袭。"
+          },
+          {
+            "species": "Sneasler",
+            "slug": "sneasler",
+            "isMega": false,
+            "item": "White Herb",
+            "ability": "Unburden",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Dire Claw",
+              "Close Combat",
+              "Fake Out",
+              "Protect"
+            ],
+            "types": [
+              6,
+              7
+            ],
+            "note": "携带剋命爪与击掌奇袭的白色香草大狃拉。借助近身战触发轻装后拥有极高爆发与异常状态摸奖能力。"
+          },
+          {
+            "species": "Primarina",
+            "slug": "primarina",
+            "isMega": false,
+            "item": "Leftovers",
+            "ability": "Liquid Voice",
+            "nature": "Modest",
+            "evs": {
+              "hp": 26,
+              "def": 3,
+              "spa": 14,
+              "spe": 23
+            },
+            "moves": [
+              "Hyper Voice",
+              "Moonblast",
+              "Calm Mind",
+              "Protect"
+            ],
+            "types": [
+              2,
+              17
+            ],
+            "note": "队伍的中速强化核心。与席多蓝恩、轰擂金刚猩组成完整火水草联防体系，在击掌奇袭与避雷针掩护下使用冥想接管对局。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "High Horsepower",
+              "Fake Out"
+            ],
+            "types": [
+              4
+            ],
+            "note": "队伍的场地与耐线支点。青草场地同时减半敌方地震伤害并给替身席多蓝恩和西狮海壬回血，击掌奇袭维持控制链。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Staraptor / Mega Heatran - Tailroom（M-D 天梯 30 队第 8 套）。集合“唱反调超级姆克鹰 + 遇水凝固超级席多蓝恩”两大特色新 Mega 的顺风/空间双速轴构筑。高速局由威吓顺风超级姆克鹰配合唱反调近身战越打越硬，掩护龙之牙雷吉铎拉戈爆发；偏慢或反顺风局则由奇麒麟开出戏法空间，交由超级席多蓝恩与生命宝珠西狮海壬反打。",
+        "team": [
+          {
+            "species": "Staraptor",
+            "slug": "mega-staraptor",
+            "isMega": true,
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "megaAbilityEn": "Contrary",
+            "nature": "Jolly",
+            "evs": {
+              "hp": 19,
+              "atk": 15,
+              "spe": 32
+            },
+            "moves": [
+              "Close Combat",
+              "Brave Bird",
+              "Tailwind",
+              "Protect"
+            ],
+            "types": [
+              6,
+              9
+            ],
+            "note": "队伍的主力高速 Mega 核心。进化前威吓降攻，进化后转为格斗/飞行属性并获得唱反调特性，近身战不再降防反而稳定提升双防 +1，兼具高攻勇鸟猛攻与顺风控速能力。"
+          },
+          {
+            "species": "Heatran",
+            "slug": "mega-heatran",
+            "isMega": true,
+            "item": "Heatranite",
+            "ability": "Flash Fire",
+            "megaAbilityEn": "Water Compaction",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Flash Cannon",
+              "Earth Power",
+              "Heat Wave",
+              "Protect"
+            ],
+            "types": [
+              1,
+              16
+            ],
+            "note": "队伍的第二 Mega 选择。未进化前靠引火免疫火系，超级进化后获得超高特攻与遇水凝固特性（受水系攻击防御 +2），在空间或顺风下都能打出毁灭级热风与加农光炮。"
+          },
+          {
+            "species": "Rillaboom",
+            "slug": "rillaboom",
+            "isMega": false,
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 24,
+              "atk": 15,
+              "spd": 14,
+              "spe": 13
+            },
+            "moves": [
+              "Fake Out",
+              "Wood Hammer",
+              "U-turn",
+              "Grassy Glide"
+            ],
+            "types": [
+              4
+            ],
+            "note": "全能联防支点。击掌奇袭掩护奇麒麟开空间或姆克鹰开顺风，青草场地削弱地震以保护超级席多蓝恩，急速折返确保轮转流畅。"
+          },
+          {
+            "species": "Primarina",
+            "slug": "primarina",
+            "isMega": false,
+            "item": "Life Orb",
+            "ability": "Liquid Voice",
+            "nature": "Modest",
+            "evs": {
+              "hp": 26,
+              "def": 3,
+              "spa": 14,
+              "spe": 23
+            },
+            "moves": [
+              "Protect",
+              "Hyper Voice",
+              "Moonblast",
+              "Aqua Jet"
+            ],
+            "types": [
+              2,
+              17
+            ],
+            "note": "高即时火力的生命宝珠西狮海壬。弃用冥想改带先制水流喷射进行残局补刀，甚至可以在需要时轻击己方超级席多蓝恩触发遇水凝固防 +2。"
+          },
+          {
+            "species": "Regidrago",
+            "slug": "regidrago",
+            "isMega": false,
+            "item": "Dragon Fang",
+            "ability": "Dragon's Maw",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Protect",
+              "Earth Power",
+              "Dragon Energy",
+              "Draco Meteor"
+            ],
+            "types": [
+              14
+            ],
+            "note": "同时适配顺风与戏法空间/帮助的范围爆发手。携带龙之牙保留守住，在奇麒麟尾甲屏蔽对手先制技时可最大化维持满血巨龙威能威力。"
+          },
+          {
+            "species": "Farigiraf",
+            "slug": "farigiraf",
+            "isMega": false,
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "nature": "Calm",
+            "evs": {
+              "hp": 23,
+              "def": 20,
+              "spa": 2,
+              "spd": 20,
+              "spe": 1
+            },
+            "moves": [
+              "Psychic",
+              "Protect",
+              "Trick Room",
+              "Helping Hand"
+            ],
+            "types": [
+              0,
+              10
+            ],
+            "note": "空间启动器与反先制掩护核心。尾甲直接保住满血雷吉铎拉戈免受击掌奇袭与青草滑梯消耗，帮助配合巨龙威能或热风实现瞬间破阵。"
+          }
+        ]
+      },
+      {
+        "author": "",
+        "player": "",
+        "code": "",
+        "summary": "Mega Raichu + Regidrago - Tailwind（M-D 天梯 30 队第 9 套）。以风妖精顺风、生命宝珠雷吉铎拉戈与讲究围巾雄性幽尾玄鱼为核心，搭配诡计金属膜赛富豪、辅助型炽焰咆哮虎与超级雷丘Y。幽尾玄鱼可通过快速折返灵活调度咆哮虎威吓或雷丘避雷针，而无防守超级雷丘Y 则同时承担了高速控场（必中电磁炮）与格斗破钢（必中真气弹）职责。",
+        "team": [
+          {
+            "species": "Basculegion",
+            "slug": "basculegion",
+            "isMega": false,
+            "item": "Choice Scarf",
+            "ability": "Adaptability",
+            "nature": "Adamant",
+            "evs": {
+              "atk": 32,
+              "def": 2,
+              "spe": 32
+            },
+            "moves": [
+              "Wave Crash",
+              "Last Respects",
+              "Aqua Jet",
+              "Flip Turn"
+            ],
+            "types": [
+              2,
+              13
+            ],
+            "note": "讲究围巾高速游击兼残局收割手（雄性）。快速折返可在造成可观伤害的同时安全换入威吓咆哮虎或避雷针雷丘，残局依靠适应力扫墓收尾。"
+          },
+          {
+            "species": "Raichu",
+            "slug": "mega-raichu-y",
+            "isMega": true,
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "megaAbilityEn": "No Guard",
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 11,
+              "spe": 23
+            },
+            "moves": [
+              "Zap Cannon",
+              "Focus Blast",
+              "Fake Out",
+              "Protect"
+            ],
+            "types": [
+              3
+            ],
+            "note": "队伍唯一的 Mega 核心。未进化时替幽尾玄鱼吸引电系招式，进化后获得无防守特性，用必中电磁炮控速并靠必中真气弹处理钢/恶系目标。"
+          },
+          {
+            "species": "Gholdengo",
+            "slug": "gholdengo",
+            "isMega": false,
+            "item": "Metal Coat",
+            "ability": "Good as Gold",
+            "nature": "Modest",
+            "evs": {
+              "hp": 17,
+              "spa": 17,
+              "spe": 32
+            },
+            "moves": [
+              "Make It Rain",
+              "Shadow Ball",
+              "Nasty Plot",
+              "Protect"
+            ],
+            "types": [
+              16,
+              13
+            ],
+            "note": "金属膜诡计强化型赛富豪。相比讲究眼镜更强调守住保活与持续站场，在咆哮虎或雷丘的击掌奇袭掩护下开出诡计即可靠淘金潮推队。"
+          },
+          {
+            "species": "Incineroar",
+            "slug": "incineroar",
+            "isMega": false,
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "nature": "Careful",
+            "evs": {
+              "hp": 32,
+              "def": 14,
+              "spd": 20
+            },
+            "moves": [
+              "Flare Blitz",
+              "Helping Hand",
+              "Parting Shot",
+              "Fake Out"
+            ],
+            "types": [
+              1,
+              15
+            ],
+            "note": "纯辅助向炽焰咆哮虎。携带帮助直接放大雷吉铎拉戈巨龙威能或赛富豪淘金潮的斩杀线，配合威吓、击掌奇袭与抛下狠话盘活整套轮转。"
+          },
+          {
+            "species": "Regidrago",
+            "slug": "regidrago",
+            "isMega": false,
+            "item": "Life Orb",
+            "ability": "Dragon's Maw",
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Dragon Energy",
+              "Draco Meteor",
+              "Earth Power",
+              "Protect"
+            ],
+            "types": [
+              14
+            ],
+            "note": "主力范围输出手。与无防守真气弹雷丘Y、咆哮虎和赛富豪共同解决钢系与妖精盲点，在顺风或帮助支持下威力惊人。"
+          },
+          {
+            "species": "Whimsicott",
+            "slug": "whimsicott",
+            "isMega": false,
+            "item": "Focus Sash",
+            "ability": "Prankster",
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "moves": [
+              "Moonblast",
+              "Tailwind",
+              "Encore",
+              "Protect"
+            ],
+            "types": [
+              4,
+              17
+            ],
+            "note": "队伍的速度启动器。恶作剧之心确保顺风与再来一次干扰，为偏中速的内敛雷吉铎拉戈与赛富豪抢回先手权。"
+          }
+        ]
+      }
+    ,
     {
       "player": "ちゃぐま",
       "tag": "ちゃぐま",
