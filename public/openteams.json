@@ -1770,6 +1770,155 @@
     }
   ],
   "doubleteams": [
+    {
+  "title": "伪空间顺风双轴进攻（超级花叶蒂 + 围巾拉帝欧斯）",
+  "author": "Riopaser",
+  "player": "Riopaser",
+  "code": "Q2GPMEF9U2",
+  "date": "2026-12-11",
+  "summary": "规则 M-D 大师球段位 Rank 4 达成 24 连胜。全队以“进攻型超级花叶蒂 + 生命宝珠席多蓝恩 + 突击背心轰擂金刚猩 + 奇麒麟”为核心骨架，外挂讲究围巾拉帝欧斯与气势披带紧张感化石翼龙，构建“顺风 + 戏法空间”双速轴进攻平衡体系。开局可依靠花叶蒂的花幕特性保护轰擂金刚猩免疫威吓打出爆发，或由围巾拉帝欧斯以戏法锁死空间手并点杀核心，中后盘再交由奇麒麟帮手/戏法空间掩护命玉席多蓝恩与超级花叶蒂完成清场。",
+  "team": [
+    {
+      "species": "Latios",
+      "slug": "latios",
+      "isMega": false,
+      "item": "Choice Scarf",
+      "ability": "Levitate",
+      "nature": "Modest",
+      "evs": {
+        "hp": 4,
+        "def": 17,
+        "spa": 20,
+        "spe": 25
+      },
+      "moves": [
+        "Draco Meteor",
+        "Trick",
+        "Luster Purge",
+        "Aura Sphere"
+      ],
+      "types": [
+        14,
+        10
+      ],
+      "note": "队伍的高速奇袭手与反空间利器。4 HP / 17 防御可硬吃仆刀将军的突袭；20 内敛特攻保证波导弹能一击带走 32 HP / 2 特防仆刀将军；25 速度配合讲究围巾超越固执围巾烈咬陆鲨。除流星群与降特防的洁净光芒外，戏法可直接将围巾塞给奇麒麟等辅助彻底锁死其功能。"
+    },
+    {
+      "species": "Heatran",
+      "slug": "heatran",
+      "isMega": false,
+      "item": "Life Orb",
+      "ability": "Flash Fire",
+      "nature": "Modest",
+      "evs": {
+        "hp": 13,
+        "spa": 30,
+        "spd": 1,
+        "spe": 22
+      },
+      "moves": [
+        "Heat Wave",
+        "Earth Power",
+        "Flash Cannon",
+        "Protect"
+      ],
+      "types": [
+        1,
+        16
+      ],
+      "note": "双速轴特攻重炮手。179 HP（13 点）为生命宝珠 10n-1 最小反伤优化实数；30 内敛特攻踩中增幅跳点，在奇麒麟帮助下大地之力可秒杀满血炽焰咆哮虎；22 速度达到 119 速，压制大嘴鸥与 118 速轰擂金刚猩，在顺风或戏法空间下皆可发挥，同时靠引火联防敌方火系进攻。"
+    },
+    {
+      "species": "Rillaboom",
+      "slug": "rillaboom",
+      "isMega": false,
+      "item": "Assault Vest",
+      "ability": "Grassy Surge",
+      "nature": "Adamant",
+      "evs": {
+        "hp": 32,
+        "atk": 15,
+        "def": 1,
+        "spd": 10,
+        "spe": 8
+      },
+      "moves": [
+        "Grassy Glide",
+        "Wood Hammer",
+        "Fake Out",
+        "High Horsepower"
+      ],
+      "types": [
+        4
+      ],
+      "note": "队伍的防御中枢与轮转王牌。32 HP / 10 特防搭配突击背心可硬吃超级耿鬼污泥炸弹等高伤特攻；15 物攻踩中固执增幅点；8 速度（113）在顺风下达到 226 超车部分高速对位。十万马力避开青草场地减半影响稳杀席多蓝恩，站在未 Mega 花叶蒂旁时还可享受花幕免疫威吓。"
+    },
+    {
+      "species": "Floette-Eternal",
+      "slug": "mega-floette",
+      "isMega": true,
+      "item": "Floettite",
+      "ability": "Flower Veil",
+      "megaAbilityEn": "Fairy Aura",
+      "nature": "",
+      "evs": {},
+      "moves": [
+        "Moonblast",
+        "Dazzling Gleam",
+        "Light of Ruin",
+        "Protect"
+      ],
+      "types": [
+        17
+      ],
+      "note": "纯进攻型超级进化核心（永恒之花；注：视频未切出其性格与详细 SP 面板，仅实战中可见为 165 HP）。未 Mega 前可利用花幕特性保护轰擂金刚猩免疫威吓；进化后触发妖精气场全面增幅月亮之力、魔法闪耀与破灭之光，配合奇麒麟帮手具备极强清场能力。"
+    },
+    {
+      "species": "Farigiraf",
+      "slug": "farigiraf",
+      "isMega": false,
+      "item": "Sitrus Berry",
+      "ability": "Armor Tail",
+      "nature": "Calm",
+      "evs": {
+        "hp": 29,
+        "def": 14,
+        "spd": 23
+      },
+      "moves": [
+        "Psychic",
+        "Helping Hand",
+        "Trick Room",
+        "Protect"
+      ],
+      "types": [
+        0,
+        10
+      ],
+      "note": "反先制枢纽与空间开关。温和性格偏重特防并兼顾物耐（224 HP），尾甲封锁击掌奇袭与突袭以保护拉帝欧斯和席多蓝恩；面对顺风高速队、灭歌队或吃吼霸体系时开出戏法空间夺回先手，常规对局则用帮助大幅提升队友爆发力。"
+    },
+    {
+      "species": "Aerodactyl",
+      "slug": "aerodactyl",
+      "isMega": false,
+      "item": "Focus Sash",
+      "ability": "Unnerve",
+      "nature": "",
+      "evs": {},
+      "moves": [
+        "Protect",
+        "Dual Wingbeat",
+        "Rock Slide",
+        "Tailwind"
+      ],
+      "types": [
+        12,
+        9
+      ],
+      "note": "队伍的顺风启动器与功能性破果位（注：视频未展示其性格与详细 SP 面板）。依靠气势披带稳开顺风，双翼与岩崩有效压制超级喷火龙Y 及风妖精/大狃拉；紧张感特性直接封锁对手的抗地果、抗斗果与文柚果，大幅提高拉帝欧斯与席多蓝恩的斩杀稳定性。"
+    }
+  ]
+},
   {
     "title": "雪天极光幕冥想平衡（超级雪妖女 + 西狮海壬）",
     "author": "",
