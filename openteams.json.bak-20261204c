@@ -1,0 +1,4452 @@
+{
+  "generatedAt": "2026-12-04 15:36:00",
+  "singleteams": [
+    {
+      "author": "kohalvi_poke",
+      "title": "双墙大爆炸 强化清场",
+      "date": "2026-12-04",
+      "summary": "《Pokémon Champions》规则 M-D 单打「撒钉 + 双墙大爆炸 + 强化清场（壁展開）」构筑。基本选出为「铝钢桥龙 + 雷吉艾勒奇 + 最适配对局的超级进化（超级拉帝亚斯或超级具甲武者）」。常规流程由结实红牌铝钢桥龙首发撒隐形岩并利用吼叫/高威力技能打乱节奏与退场，随后雷吉艾勒奇上场铺设反射壁与光墙并使用大爆炸退场，最后交由双墙掩护下的超级进化核心（或高速移动幽尾玄鱼）完成强化推队。当对手拥有雷丘或雷吉艾勒奇时改派天蝎王首发抢占对位优势，面对受向耐久队伍或需要额外铺钉时也可用天蝎王撒菱消耗。",
+      "codes": "A3QFNGSBMR",
+      "team": [
+        {
+          "species": "Latias",
+          "slug": "mega-latias",
+          "isMega": true,
+          "item": "Latiasite",
+          "ability": "Levitate",
+          "megaAbilityEn": "Levitate",
+          "nature": "Timid",
+          "evs": {
+            "hp": 32,
+            "def": 1,
+            "spa": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Mist Ball",
+            "Aura Sphere",
+            "Calm Mind",
+            "Recover"
+          ],
+          "types": [
+            14,
+            10
+          ],
+          "note": "队伍的特攻向超级进化清场核心。在雷吉艾勒奇铺设的双墙与队友撒下的钉子掩护下，通过冥想与自我再生稳步强化并回复血线。胆小满 HP 满速配置兼顾优秀综合耐久与先手压制力，薄雾球提供稳定超能本系输出，波导弹则用于补充对钢和恶属性盲点的打击面。"
+        },
+        {
+          "species": "Golisopod",
+          "slug": "mega-golisopod",
+          "isMega": true,
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "megaAbilityEn": "Tough Claws",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 31,
+            "atk": 32,
+            "spe": 3
+          },
+          "moves": [
+            "Leech Life",
+            "Aqua Jet",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "types": [
+            11,
+            16
+          ],
+          "note": "队伍的物理向超级进化清场核心。进化后转为虫/钢属性并获得硬爪特性，在双墙掩护下通过剑舞强化攻击后，可凭借硬爪加成的吸血实现高输出与续航，再搭配水流喷射与突袭双先制强力收割残局（隐形岩和撒菱压低血线后极具统治力）。拉了 3 点速度微调内战同速。"
+        },
+        {
+          "species": "Regieleki",
+          "slug": "regieleki",
+          "isMega": false,
+          "item": "Light Clay",
+          "ability": "Transistor",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 28,
+            "atk": 32,
+            "def": 1,
+            "spe": 5
+          },
+          "moves": [
+            "Supercell Slam",
+            "Explosion",
+            "Reflect",
+            "Light Screen"
+          ],
+          "types": [
+            3
+          ],
+          "note": "基本选出的关键衔接手。携带光之黏土负责铺设 8 回合反射壁与光墙，随后使用大爆炸造成巨额伤害并主动退场，让后排超级进化核心或幽尾玄鱼无伤上场强化。固执满攻（167）配合电晶体赋予闪电强袭可观的单点爆发（即便落空半血反伤也有助于主动退场），28 点 HP 提高双墙开出率，225 速度已快过绝大多数常规高速手。"
+        },
+        {
+          "species": "Gliscor",
+          "slug": "gliscor",
+          "isMega": false,
+          "item": "Toxic Orb",
+          "ability": "Poison Heal",
+          "nature": "Careful",
+          "evs": {
+            "hp": 27,
+            "def": 7,
+            "spd": 32
+          },
+          "moves": [
+            "Earthquake",
+            "Protect",
+            "Stealth Rock",
+            "Spikes"
+          ],
+          "types": [
+            8,
+            9
+          ],
+          "note": "针对性首发与反受队核心。当对手队伍中存在雷丘和雷吉艾勒奇时优先作为初手拦截电系；面对受向耐久宝可梦较多或需要铺设撒菱的对局时也常选出。慎重满特防配合剧毒宝珠剧毒疗愈与守住极具磨血续航能力，同时携带隐形岩与撒菱双钉，搭配地震保持对地面弱点目标的压力。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-male",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "def": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Wave Crash",
+            "Last Respects",
+            "Aqua Jet",
+            "Agility"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "note": "除双 Mega 外的另一位壁后终结手（雄性）。在铝钢桥龙倒下且雷吉艾勒奇大爆炸退场后登场，扫墓威力直接拉满至 150，配合适应力与生命宝珠爆发极高；双墙掩护下开出高速移动即可超车全场，波动冲与先制水流喷射进一步确保推队稳定性。"
+        },
+        {
+          "species": "Archaludon",
+          "slug": "archaludon",
+          "isMega": false,
+          "item": "Red Card",
+          "ability": "Sturdy",
+          "nature": "Modest",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Draco Meteor",
+            "Steel Beam",
+            "Roar",
+            "Stealth Rock"
+          ],
+          "types": [
+            16,
+            14
+          ],
+          "note": "基本选出的首发起点。结实特性保证至少一次行动机会稳定撒出隐形岩，红牌能够强行打断对手的强化或逼迫替换；后续可按吼叫配合隐形岩蹭血并破除起点，或直接用内敛满特攻（194）的流星群与铁蹄光线制造高额伤害并顺势自残退场，无缝衔接雷吉艾勒奇开墙。"
+        }
+      ]
+    },
+    {
+      "author": "SX SAD.",
+      "title": "超级狠辣椒 平衡",
+      "date": "2026-11-30",
+      "summary": "超级狠辣椒能废掉任何不免疫灼伤的物攻手，这是它的一大优势。钢铠鸦用来补狠辣椒的飞行属性和毒属性弱点，而且除了晶光花以外，大多数岩石属性攻击手它都能稳稳接下。烈咬陆鲨和西狮海壬补全了标准的“烈咬陆鲨 + 西狮海壬 + 钢铠鸦”联防轴。烈咬陆鲨拉特防是为了避免一碰面就被火神蛾、超级喷火龙Y或超级晶光花直接推穿。铝钢桥龙抗妖精属性和电属性，凭借广打击面通常作为首发，尤其重要的是用“流星群”狙击超级烈咬陆鲨Z（Garchomp Z），同时还能作为针对晶光花的额外保险（用“加农光炮”有 12.5% 的概率直接一击必杀（OHKO）；如果烈咬陆鲨已经倒了，而且场上没撒隐形岩或对超级晶光花没有蹭到任何血线，那我真不知道你在打什么了）。火焰鸡携带“气球”能让它面对龙头地鼠这类宝可梦时更容易直接主宰对局，而且在需要时也能帮忙压低河马兽的血线。",
+      "team": [
+        {
+          "species": "Scovillain",
+          "slug": "mega-scovillain",
+          "isMega": true,
+          "item": "Scovillainite",
+          "ability": "Chlorophyll",
+          "megaAbilityEn": "Spicy Spray",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Giga Drain",
+            "Flamethrower",
+            "Protect",
+            "Leech Seed"
+          ],
+          "types": [
+            4,
+            1
+          ],
+          "note": "物耐受向配置，配合超级进化后的特性（辣椒喷发 Spicy Spray，接触即灼伤）限制物攻手，用“寄生种子 + 守住 + 终极吸取”打消耗回复。"
+        },
+        {
+          "species": "Corviknight",
+          "slug": "corviknight",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Pressure",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Brave Bird",
+            "Defog",
+            "Roost",
+            "Iron Defense"
+          ],
+          "types": [
+            9,
+            16
+          ],
+          "note": "队伍的物理盾牌与除钉手，负责联防飞行/毒属性及常规岩石属性招式，并通过“铁壁 + 羽栖”卡死物攻端。"
+        },
+        {
+          "species": "Garchomp",
+          "slug": "garchomp",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Rough Skin",
+          "nature": "Careful",
+          "evs": {
+            "hp": 31,
+            "spd": 32,
+            "spe": 3
+          },
+          "moves": [
+            "Stealth Rock",
+            "Dragon Tail",
+            "Earthquake",
+            "Rock Tomb"
+          ],
+          "types": [
+            14,
+            8
+          ],
+          "note": "特防向功能盾，负责撒“隐形岩”压制血线、用“龙尾”吹飞强化手、“岩石封锁”控速并针对火神蛾与超级喷火龙Y。"
+        },
+        {
+          "species": "Primarina",
+          "slug": "primarina",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Torrent",
+          "nature": "Modest",
+          "evs": {
+            "hp": 32,
+            "def": 2,
+            "spa": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Surf",
+            "Psychic Noise",
+            "Aqua Jet"
+          ],
+          "types": [
+            2,
+            17
+          ],
+          "note": "和上一队配置基本一致（这队未拉速度，把努力值全给了 HP），作为核心特攻手与联防枢纽，利用“精神噪音”封锁对手回复。"
+        },
+        {
+          "species": "Archaludon",
+          "slug": "archaludon",
+          "isMega": false,
+          "item": "Choice Scarf",
+          "ability": "Stamina",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Flash Cannon",
+            "Draco Meteor",
+            "Thunderbolt",
+            "Aura Sphere"
+          ],
+          "types": [
+            16,
+            14
+          ],
+          "note": "与上一队完全相同的讲究围巾速攻配置，负责先手救场、狙击龙属性威胁，以及用“加农光炮”收割残血的超级晶光花。"
+        },
+        {
+          "species": "Blaziken",
+          "slug": "blaziken",
+          "isMega": false,
+          "item": "Air Balloon",
+          "ability": "Speed Boost",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Flare Blitz",
+            "Close Combat",
+            "Thunder Punch",
+            "Swords Dance"
+          ],
+          "types": [
+            1,
+            6
+          ],
+          "note": "残局推队核心。依靠“气球”免疫地面属性，面对龙头地鼠等地面属性输出手时能安稳点出“剑舞”，配合“加速”特性完成清场；“雷电拳”则用来补充打击面处理水/飞行属性。"
+        }
+      ]
+    },
+    {
+      "author": "SX SAD.",
+      "title": "大食花 铺钉消耗",
+      "date": "2026-11-30",
+      "summary": "我选大食花是因为我想推一队围绕它构建的队伍。洗翠大剑鬼能帮大食花挡住火属性、冰属性和超能力属性招式，同时还能顺带撒钉，这就是它的价值所在。河马兽能防止你一碰面就被巴布土拨或火焰鸡直接推穿，而西狮海壬则是用来补充火属性、格斗属性和冰属性抗性的。而且西狮海壬打谁都太疼了，所以我很多队伍都会带上它当泛用外挂位。钢铠鸦用来补上强力地面属性攻击的联防缺口，接下轰擂金刚猩这类宝可梦的草属性招式，并在你需要围绕苍炎刃鬼做操作时帮忙清钉。苍炎刃鬼和上面的火焰鸡、仆刀将军类似，是那种能抓准对面钢铠鸦点“清除浓雾”的时机、进而主宰对局的潜力核心。我记得好几次都是硬吃龙头地鼠的“地震”强行点出“剑舞”完成强化的（而且“悔念剑”是在受到凸凸头盔这类反伤之前先结算回复的）。",
+      "team": [
+        {
+          "species": "Victreebel",
+          "slug": "mega-victreebel",
+          "isMega": true,
+          "item": "Victreebelite",
+          "ability": "Chlorophyll",
+          "megaAbilityEn": "Innards Out",
+          "nature": "Rash",
+          "evs": {
+            "hp": 32,
+            "atk": 2,
+            "spa": 32
+          },
+          "moves": [
+            "Giga Drain",
+            "Sucker Punch",
+            "Sludge Wave",
+            "Strength Sap"
+          ],
+          "types": [
+            4,
+            7
+          ],
+          "note": "双刀续航向配置。双本“终极吸取 + 污泥波”打输出，配合“吸取力量”削弱物攻手并回血，再带先制“突袭”补刀收割。"
+        },
+        {
+          "species": "Samurott",
+          "slug": "samurott-hisui",
+          "isMega": false,
+          "item": "Black Glasses",
+          "ability": "Sharpness",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Ceaseless Edge",
+            "Sacred Sword",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "types": [
+            2,
+            15
+          ],
+          "note": "队伍的攻击型撒钉手兼联防轴，接下大食花怕的火/冰/超能力招式，用“锋锐 + 黑色眼镜”加成的“秘剑・千重涛”一边压血一边铺满撒菱。"
+        },
+        {
+          "species": "Primarina",
+          "slug": "primarina",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Torrent",
+          "nature": "Modest",
+          "evs": {
+            "hp": 22,
+            "def": 2,
+            "spa": 32,
+            "spe": 10
+          },
+          "moves": [
+            "Moonblast",
+            "Surf",
+            "Psychic Noise",
+            "Aqua Jet"
+          ],
+          "types": [
+            2,
+            17
+          ],
+          "note": "与第一队完全相同的配置（拉 10 点速度压制钢铠鸦等偏慢目标），负责提供火/格斗/冰抗性以及高额特攻压制力。"
+        },
+        {
+          "species": "Hippowdon",
+          "slug": "hippowdon",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Sand Stream",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Earthquake",
+            "Stealth Rock",
+            "Slack Off",
+            "Whirlwind"
+          ],
+          "types": [
+            8
+          ],
+          "note": "纯物理盾牌，专门防巴布土拨、火焰鸡等高爆发物攻手，配合“隐形岩 + 吹飞”与大剑鬼的撒菱形成双钉消耗体系。"
+        },
+        {
+          "species": "Ceruledge",
+          "slug": "ceruledge",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Weak Armor",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Bitter Blade",
+            "Shadow Sneak",
+            "Poltergeist",
+            "Swords Dance"
+          ],
+          "types": [
+            1,
+            13
+          ],
+          "note": "队伍的清场核心。依靠“气势披带 + 碎裂铠甲”白嫖速度提升并点出“剑舞”，随后用高威力本系“悔念剑”吸血续航（先回血再吃凸凸头盔反伤，保证不会自爆）与“灵骚”完成推队。"
+        },
+        {
+          "species": "Corviknight",
+          "slug": "corviknight",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Pressure",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Body Press",
+            "Defog",
+            "Roost",
+            "Iron Defense"
+          ],
+          "types": [
+            9,
+            16
+          ],
+          "note": "和上一队相比，攻击招式从“勇鸟猛攻”换成了“扑击（Body Press）”，配合“铁壁”大幅提升伤害；核心任务之一是清掉场地上的钉子，保住苍炎刃鬼的“气势披带”。"
+        }
+      ]
+    },
+    {
+      "author": "Ultraman1",
+      "title": "阿勃梭鲁Z 双恶核",
+      "date": "2026-11-30",
+      "summary": "回到「阿勃梭鲁Z + 仆刀将军」双恶系物理核心，配双保险辅助（布莉姆温治愈之愿、大剑鬼气势披带尖兵）与两条耐久线（火神蛾蝶舞、龙头地鼠工兵）。这套明显在测「恶系双核开局、后期交给火神蛾收尾」的结构。",
+      "team": [
+        {
+          "species": "Absol",
+          "slug": "mega-absol-z",
+          "isMega": true,
+          "item": "Absolite Z",
+          "ability": "Justified",
+          "megaAbilityEn": "Sharpness",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Shadow Claw",
+            "Close Combat",
+            "Substitute",
+            "Swords Dance"
+          ],
+          "types": [
+            15,
+            13
+          ],
+          "note": "锋锐 + 替身剑舞：替身挡住状态与先制，安全完成强化，暗影爪吃锋锐加成后直接压血。"
+        },
+        {
+          "species": "Kingambit",
+          "slug": "kingambit",
+          "isMega": false,
+          "item": "Shuca Berry",
+          "ability": "Supreme Overlord",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 10,
+            "atk": 32,
+            "spe": 24
+          },
+          "moves": [
+            "Kowtow Cleave",
+            "Iron Head",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "types": [
+            15,
+            16
+          ],
+          "note": "卡速型残局位：24 点速度专门先手打同族与慢速墙，腰木果吃地面一击保命，残局靠大将叠攻收尾。"
+        },
+        {
+          "species": "Samurott",
+          "slug": "samurott-hisui",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Sharpness",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Taunt",
+            "Ceaseless Edge",
+            "Sacred Sword",
+            "Aqua Jet"
+          ],
+          "types": [
+            2,
+            15
+          ],
+          "note": "气腰尖兵：挑衅封住对手的撒钉与强化，秘剑・千重涛铺钉，水流喷射收残，本队更像开局工具人。"
+        },
+        {
+          "species": "Hatterene",
+          "slug": "hatterene",
+          "isMega": false,
+          "item": "Air Balloon",
+          "ability": "Magic Bounce",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spe": 2
+          },
+          "moves": [
+            "Nuzzle",
+            "Psychic Noise",
+            "Draining Kiss",
+            "Healing Wish"
+          ],
+          "types": [
+            10,
+            17
+          ],
+          "note": "辅助保险：魔法镜反弹变化技、气球免疫地面，治愈之愿可以在关键时刻牺牲自己把后排满血复活。"
+        },
+        {
+          "species": "Excadrill",
+          "slug": "excadrill",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Mold Breaker",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Stealth Rock",
+            "Iron Head",
+            "High Horsepower",
+            "Rapid Spin"
+          ],
+          "types": [
+            8,
+            16
+          ],
+          "note": "速度向工兵：先手撒钉与高速旋转，莲蒲果专门吃格斗系一击，保证工兵职责不被先制打掉。"
+        },
+        {
+          "species": "Volcarona",
+          "slug": "volcarona",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Flame Body",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spa": 2
+          },
+          "moves": [
+            "Morning Sun",
+            "Giga Drain",
+            "Fiery Dance",
+            "Quiver Dance"
+          ],
+          "types": [
+            11,
+            1
+          ],
+          "note": "后期清场点：物耐蝶舞配合晨光与终极吸取双续航，火之舞输出同时叠特攻，是这套阵容的上限所在。"
+        }
+      ]
+    },
+    {
+      "summary": "超能艳鸵向来以“赌对位（matchup fish）”闻名，总得祈祷别撞上那些天克它的天敌。好在随着时间推移，这些天敌的使用率都在下降，而且 M-C 赛季/分级的新增下放宝可梦（M-C drops）也为它突破盲点提供了很大帮助。携带“凸凸头盔”的烈咬陆鲨能惩罚许多恶属性和钢属性宝可梦，比如仆刀将军、洗翠大剑鬼（Hamurott）、超级阿勃梭鲁Z以及超级具甲武者，迅速磨低它们的血线。在被布莉姆温恶心了太多次彻底破防之后，我加入了带“隐形岩”的龙头地鼠来顶着布莉姆温撒钉，并把“撒菱”交给了烈咬陆鲨。“引火”特性的苍炎刃鬼让我们不至于一碰面就被超级喷火龙Y这类火属性打手直接打穿，同时为队伍补充了先制手段，还能打出一些意想不到的操作，比如一发“灵骚”直接一击必杀（OHKO）西狮海壬。\n\n最后，我们自己也带了西狮海壬，用来在第一回合反制对面的西狮海壬和多龙巴鲁托。",
+      "team": [
+        {
+          "species": "Espathra",
+          "slug": "espathra",
+          "isMega": false,
+          "item": "Grassy Seed",
+          "ability": "Speed Boost",
+          "nature": "Modest",
+          "evs": {
+            "hp": 14,
+            "spa": 32,
+            "spe": 20
+          },
+          "moves": [
+            "Calm Mind",
+            "Protect",
+            "Stored Power",
+            "Dazzling Gleam"
+          ],
+          "types": [
+            10
+          ],
+          "note": "青草场地强化推队核心。踏入青草场地触发“青草种子”提升 1 级防御，配合“守住 + 加速”与“冥想”快速叠加能力等级，将本系“辅助力量”的威力推向极限，并用“魔法闪耀”打击盲点恶属性。魔法闪耀/辅助力量也可以换成“接棒”，直接把强化传给队友。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Terrain Extender",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 26,
+            "atk": 32,
+            "spe": 8
+          },
+          "moves": [
+            "Grassy Glide",
+            "Knock Off",
+            "U-turn",
+            "Superpower"
+          ],
+          "types": [
+            4
+          ],
+          "note": "场地辅助与物理压制手。携带“大地膜”延长青草场地回合，为超能艳鸵、烈咬陆鲨和西狮海壬提供场地增益与续航；配招放弃了“挑衅”，改带“蛮力”直接重创钢属性与恶属性。"
+        },
+        {
+          "species": "Garchomp",
+          "slug": "garchomp",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Rough Skin",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 31,
+            "spe": 3
+          },
+          "moves": [
+            "Spikes",
+            "Dragon Pulse",
+            "Earth Power",
+            "Flamethrower"
+          ],
+          "types": [
+            14,
+            8
+          ],
+          "note": "极有特色的物耐特攻向撒菱流烈咬陆鲨（大胆性格）。依靠“粗糙皮肤 + 凸凸头盔”的双重接触反伤惩罚仆刀将军、洗翠大剑鬼等物攻手，把“隐形岩”让给龙头地鼠后自己改带“撒菱”，并用“喷射火焰”精准针对钢铠鸦等钢属性。"
+        },
+        {
+          "species": "Ceruledge",
+          "slug": "ceruledge",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 1,
+            "atk": 32,
+            "def": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Poltergeist",
+            "Bitter Blade",
+            "Shadow Sneak",
+            "Swords Dance"
+          ],
+          "types": [
+            1,
+            13
+          ],
+          "note": "队伍唯一的火属性联防盾兼爆发打手。放弃“碎裂铠甲”改用“引火”来联防超级喷火龙Y等高火力火属性攻击；携带“生命宝珠”拉满伤害，“灵骚”可以直接秒杀无耐向西狮海壬，“悔念剑”则能吸回生命宝珠的反伤。"
+        },
+        {
+          "species": "Primarina",
+          "slug": "primarina",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Torrent",
+          "nature": "Modest",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Calm Mind",
+            "Surf",
+            "Moonblast",
+            "Psychic Noise"
+          ],
+          "types": [
+            2,
+            17
+          ],
+          "note": "与之前几队的“文柚果 + 水流喷射”配置不同，这只西狮海壬拉满了速度努力值，携带“吃剩的东西”（配合青草场地实现双倍每回合回血），放弃先制改带“冥想”作为站场强化输出手，专门压制多龙巴鲁托和内战西狮海壬。"
+        },
+        {
+          "species": "Excadrill",
+          "slug": "excadrill",
+          "isMega": false,
+          "item": "Occa Berry",
+          "ability": "Mold Breaker",
+          "nature": "Jolly",
+          "evs": {
+            "atk": 28,
+            "spd": 6,
+            "spe": 32
+          },
+          "moves": [
+            "Stealth Rock",
+            "Rapid Spin",
+            "Iron Head",
+            "Rock Tomb"
+          ],
+          "types": [
+            8,
+            16
+          ],
+          "note": "专门针对布莉姆温与火属性的首发撒钉/清钉手。依靠“破格”无视布莉姆温的“魔法镜”特性强行撒出“隐形岩”，并用本系“铁头”压制妖精属性；携带半减火属性伤害的“巧可果”，保证面对火属性招式时也能稳稳完成撒钉或清钉任务。"
+        }
+      ],
+      "title": "超能艳鸵 赌对位",
+      "date": "2026-11-30"
+    },
+    {
+      "author": "ゆかい",
+      "title": "M-6 第1名 喷火龙Y",
+      "date": "2026-11-30",
+      "player": "まおう",
+      "code": "QDTYHVY4BC",
+      "summary": "M-6 单打最终第1名，Rating 2555。这是一支以Mega喷火龙Y为核心，布莉姆温和幽尾玄鱼为战术支点的单打进攻队伍。整体采用先手压制、戏法空间、治愈之愿恢复核心攻击手的战术循环。构筑重点不是追求单次攻击的极限伤害，而是通过耐久投资提高核心攻击手的生存能力，争取多次投入战斗的机会。幽尾玄鱼利用替身和高速移动兼顾戏法空间内外的进攻能力，河马兽和三首恶龙则分别提供物理防御与速度补充。",
+      "team": [
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spa": 1,
+            "spd": 1
+          },
+          "moves": [
+            "Weather Ball",
+            "Rock Tomb",
+            "Solar Beam",
+            "Dragon Pulse"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的核心输出手，通常作为首发；对攻到快倒下之前交给布莉姆温重新展开。选喷火龙Y＋布莉姆温时，关键是如何「活着退场」把局面带进有利展开——把防御拉满的收益很实在：不会被意外的岩崩直接打落，也能吃下剑舞烈咬陆鲨的鳞射（スケイルショット）4 次。配招取岩石封锁＋龙之波动，可以把首发内战、戟脊龙以及后排的谜拟丘都变成有利对局；天气球＋龙之波动能打倒烈咬陆鲨，岩石封锁＋天气球能打倒气势披带戟脊龙，火力刚好够。耐久线：HB 吃特化烈咬陆鲨的岩崩 18.7%，HD 吃特攻 185 赛富豪的力量宝石 31.2%。"
+        },
+        {
+          "species": "Kangaskhan",
+          "slug": "mega-kangaskhan",
+          "isMega": true,
+          "item": "Kangaskhanite",
+          "ability": "Scrappy",
+          "megaAbilityEn": "Parental Bond",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 27,
+            "atk": 32,
+            "def": 1,
+            "spd": 6
+          },
+          "moves": [
+            "Body Slam",
+            "Earthquake",
+            "Ice Punch",
+            "Circle Throw"
+          ],
+          "types": [
+            0
+          ],
+          "considered": [
+            "Sucker Punch（曾考虑，未采用）",
+            "Counter（曾测试替换）"
+          ],
+          "note": "针对喷火龙Y不利对局的反制位，主要应对晶光花和快龙相关阵容。巴投可以打断对手的剑舞、铁壁等强化战术，并通过强制换人打乱对方节奏，为后排幽尾玄鱼创造收割机会。作者曾考虑突袭，但最终没有采用；也测试过双倍奉还。"
+        },
+        {
+          "species": "Hatterene",
+          "slug": "hatterene",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Magic Bounce",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Trick Room",
+            "Draining Kiss",
+            "Psychic Noise",
+            "Healing Wish"
+          ],
+          "types": [
+            10,
+            17
+          ],
+          "note": "队伍的核心辅助和战术发动机。主要负责处理隐形岩、哈欠等干扰，开启戏法空间控制速度，并通过治愈之愿恢复已经消耗过的核心攻击手。文柚果用于提高生存能力。对烈咬陆鲨可以后手换入并直接做出有利展开。作者强调不能无脑开启戏法空间，需要根据对手、天气剩余回合和当前局势决定行动时机。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion",
+          "isMega": false,
+          "item": "Spell Tag",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 8,
+            "atk": 32,
+            "def": 18,
+            "spd": 5,
+            "spe": 3
+          },
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Agility",
+            "Substitute"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "note": "队伍的核心收割手，负责利用戏法空间创造进攻机会，同时具备独立强化速度的能力。替身可以规避突袭、哈欠等干扰，并惩罚对手过于保守的换人行为。高速移动使其在戏法空间结束后仍有继续进攻的能力。缺点是缺少水属性攻击招式，对卡比兽缺乏有效打击手段，面对爱管侍时也存在选出困难。"
+        },
+        {
+          "species": "Hippowdon",
+          "slug": "hippowdon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Sand Stream",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Protect",
+            "Yawn",
+            "Earthquake",
+            "Slack Off"
+          ],
+          "types": [
+            8
+          ],
+          "note": "队伍的物理防御位，主要针对谜拟丘、仆刀将军等物理攻击手。当布莉姆温的戏法空间体系难以有效应对对手时，可以选择河马兽提供稳定的防御能力。作者考虑过隐形岩，但认为守住能够显著提高河马兽的单体作战能力，因此倾向于保留守住。"
+        },
+        {
+          "species": "Hydreigon",
+          "slug": "hydreigon",
+          "isMega": false,
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "nature": "Modest",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Dark Pulse",
+            "Draco Meteor",
+            "Flamethrower",
+            "Focus Blast"
+          ],
+          "types": [
+            15,
+            14
+          ],
+          "note": "队伍的速度补充和属性补盲位，主要用于处理对方幽尾玄鱼以及弥补整体速度不足。真气弹用于增加对仆刀将军、月亮伊布和班基拉斯等目标的应对能力。作者认为龙之波动在实战中的稳定性更好，尤其在面对快龙时表现不错；真气弹的实际发挥则不够理想。"
+        }
+      ]
+    },
+    {
+      "author": "meltdowner",
+      "title": "M-6 第3名 河马兽",
+      "date": "2026-11-30",
+      "player": "かんた",
+      "code": "0FGM1DHGG1",
+      "summary": "M-6 单打最终第 3 名。构筑概念是「把河马兽用强、把 Mega 位用强」。这是一支以河马兽为防御核心、具甲武者为物理突破手、Mega 晶光花为第二 Mega 攻击核心的单打平衡队。构筑思路是充分发挥河马兽的冰冻牙、哈欠和偷懒，通过稳定换入和回合管理覆盖不同对局；利用爱管侍作为高压首发，弥补河马兽对部分特殊攻击手和属性不利对局的弱点；具甲武者通过剑舞、吸血、突袭和挑衅突破常见物理盾牌；Mega 晶光花则负责处理具甲武者容易吸引的喷火龙、大竺葵、快龙和加热洛托姆等目标。钢铠鸦和西狮海壬负责扩大整体防御覆盖面。队伍的核心不是固定的六选三，而是根据对手阵容提前规划对局路线，灵活选择首发和后排。",
+      "team": [
+        {
+          "species": "Hippowdon",
+          "slug": "hippowdon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Sand Stream",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 12,
+            "spd": 22
+          },
+          "moves": [
+            "Earthquake",
+            "Ice Fang",
+            "Yawn",
+            "Slack Off"
+          ],
+          "types": [
+            8
+          ],
+          "note": "构筑的核心。面对当前环境评价很高的 Mega 暴飞龙，以及招式类型变多、越来越难接下的烈咬陆鲨／路卡利欧，它都能充当稳定的缓冲。带上冰冻牙后，单只就能处理暴飞龙，Mega 位因此有了更大的选择空间。这套构筑里不少成员是「单看单体强度」才采用的，所以队内存在多处反协同——气势披带和河马兽的沙暴、精神场地和突袭都会互相拖后腿；但靠它的哈欠＋偷懒，回合管理足够强，这些要素可以分开使用。比赛中没遇到过麻烦，只是算伤害时觉得防御端数值略少，视构筑可以考虑压低 D 线、把 B 拉高。调整思路：HB 11n（B=165）；带吃剩的东西时，A197 Mega 暴飞龙的舍身冲撞几乎 2 耐、A233 Mega 火焰鸡的闪焰冲锋 2 耐；HD 吃 C197 Mega 快龙的流星群 ×2（含 C 下降）也能 2 耐，等于可以对着 Mega 烈咬陆鲨Z 后手换入。"
+        },
+        {
+          "species": "Glimmora",
+          "slug": "mega-glimmora",
+          "isMega": true,
+          "item": "Glimmoranite",
+          "ability": "Toxic Debris",
+          "megaAbilityEn": "Adaptability",
+          "nature": "Timid",
+          "evs": {
+            "hp": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Power Gem",
+            "Sludge Wave",
+            "Energy Ball",
+            "Earth Power"
+          ],
+          "types": [
+            12,
+            7
+          ],
+          "note": "队伍的第二 Mega，作为具甲武者的后备 Mega 位采用。具甲武者容易把对手引向喷火龙、大竺葵、快龙、加热洛托姆这些方向，而它对这类目标很强势，所以是最合适的补充拼图。作者说这个赛季用它的选出比以往任何赛季都多、发挥也大，回头看作构筑的一块非常正确。努力值为了火力和快过最速的爱管侍、喷火龙、Mega 快龙，选择 CS 拉满。坦白讲这个调整有点硬凑——本构筑很怕对手的 Mega 晶光花，所以选了内战中更容易赢的胆小；但单看单体性能，内敛明显更强，因此推荐内敛。调整思路：CS 拉满（C=182／S=151）、HP 与 D 各余 1 点。"
+        },
+        {
+          "species": "Corviknight",
+          "slug": "corviknight",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Mirror Armor",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 5,
+            "spd": 29
+          },
+          "moves": [
+            "Iron Head",
+            "Defog",
+            "U-turn",
+            "Roost"
+          ],
+          "types": [
+            9,
+            16
+          ],
+          "note": "用惯了的缓冲位，能扩大面对花叶蒂、甲贺忍蛙、魔幻假面喵相关阵容时的选出范围。特性选镜甲是为了针对会撒「撒娇」的花叶蒂；招式带清除浓雾，能处理场地，也扛得住具甲武者＋爱管侍比较怕的撒菱类招式。凸凸头盔是为了对付数量不多、但构筑整体很怕的 Mega 姆克鹰。全队唯一的反省点就是这只：一是高分段流行隐形岩＋赛富豪的破防体系，想点清除浓雾的对手往往根本不出场；二是面对构筑很怕的暴鲤龙＋具甲武者，它明明有镜甲＋凸凸头盔这些对暴鲤龙有利的要素，却因为招式配置选不进去而输掉。若要在保持对花叶蒂性能的前提下改善，就是把清除浓雾换成勇鸟猛攻或诅咒（当时高分段暴鲤龙基本都带挑衅，所以推荐勇鸟猛攻）。调整思路：B 11n（143），D 尽量拉高（29 SP）。"
+        },
+        {
+          "species": "Primarina",
+          "slug": "primarina",
+          "isMega": false,
+          "item": "Chesto Berry",
+          "ability": "Torrent",
+          "nature": "Modest",
+          "evs": {
+            "hp": 28,
+            "def": 24,
+            "spe": 14
+          },
+          "moves": [
+            "Sparkling Aria",
+            "Moonblast",
+            "Calm Mind",
+            "Rest"
+          ],
+          "types": [
+            2,
+            17
+          ],
+          "note": "本规则最强的普通位，确定轴心 Mega 之后用来补选出的缺口。火系 Mega 会逼着首发上晶光花，因此需要一个能对着常与火系 Mega 同队、河马兽又换不进去的戟脊龙后手换入的通用宝可梦——于是选了睡觉型西狮海壬。另外如前所述，面对带钢铠鸦的阵容时，比起爱管侍更想投一只能管理 HP 的特殊攻击手；而对手阵容里常与钢铠鸦同出的 Mega 耿鬼，冥想对它很强（急速折返＋污泥波也只是刚好被打进激流范围）。处理对手河马兽的活全交给了具甲武者，给它带上能扛哈欠的零余果，进一步拓宽了选出面。调整思路：HB 含隐形岩吃 A197 暴飞龙的舍身冲撞确定耐（A216 的舍身冲撞也从容）；C＋1 的月亮之力约九成带走 H147／D90 的路卡利欧；HD 含隐形岩吃 C237 路卡利欧Z 的铁蹄光线几乎耐（93.7%）；S 快过准速具甲武者（对手 90，这边 94）并留出余量。"
+        },
+        {
+          "species": "Indeedee",
+          "slug": "indeedee",
+          "isMega": false,
+          "gender": "M",
+          "item": "Focus Sash",
+          "ability": "Psychic Surge",
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "spd": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Expanding Force",
+            "Psychic Noise",
+            "Mystical Fire",
+            "Encore"
+          ],
+          "types": [
+            10,
+            0
+          ],
+          "note": "万能王牌。作为能和河马兽不利的首发——西狮海壬、空气球赛富豪、戟脊龙——对拼的首发位采用。面对没有恶属性的队伍，几乎找不到不选它的理由。一般属性配合精神场地很优秀：能逼赛富豪交淘金潮；而且只要靠气势披带留下 1 HP，就可以不怕先制技地强推高火力招式或再来一次。副招式的精神噪音不只对套路队强，还能挡住光靠广域战力推不掉的赛富豪和钢铠鸦——本构筑正好很怕这些钢系，所以是必须的一招。备选方案是把性格改成内敛，这样广域战力 ×2 约九成七能带走文柚果西狮海壬，但代价是被攻速型（AS）谜拟丘、最速戟脊龙、铝钢桥龙超速，需要自己权衡。调整思路：CS 拉满（C=157／S=161），余下 2 点给 D——因为对着魔法火焰要连吃多次特殊招的场面很多；广域战力 ×2 对 H165／D85 的铝钢桥龙约九成七能带走。"
+        },
+        {
+          "species": "Golisopod",
+          "slug": "mega-golisopod",
+          "isMega": true,
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "megaAbilityEn": "Tough Claws",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 9,
+            "atk": 25,
+            "def": 1,
+            "spd": 1,
+            "spe": 30
+          },
+          "moves": [
+            "Leech Life",
+            "Sucker Punch",
+            "Swords Dance",
+            "Taunt"
+          ],
+          "types": [
+            11,
+            16
+          ],
+          "note": "破坏新规则的恶魔宝可梦。高耐久＋强化技＋高威力吸血，能无视属性相性跟大量宝可梦对拼，这一点被高度评价。挑衅如前所述，可以不管对手是哪种河马兽、钢铠鸦、超坏星体系都直接混进选出；而且能把突袭这种看对手脸色的招式变成确定打中的局面，配招非常合理。虽说半减也能对拼，但面对带火招的 Mega 位和路卡利欧基本无能为力，所以带喷火龙／快龙的阵容干脆不选；其余对局就后排放河马兽＋西狮海壬或爱管侍硬撑。调整思路：H 16n-1（159）；S 11n＝99，能连「对着准速具甲武者配的」西狮海壬和钢铠鸦一起快过；A 尽量拉高（170）。"
+        }
+      ]
+    },
+    {
+      "author": "Cresselia",
+      "title": "路卡利欧Z 当季第4",
+      "date": "2026-11-30",
+      "player_name": null,
+      "team_code": "2RH3XFKJN1",
+      "team": [
+        {
+          "pokemon": "河马兽",
+          "pokemon_en": "Hippowdon",
+          "form": null,
+          "item": "吃剩的东西",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 32,
+            "atk": 0,
+            "def": 12,
+            "spa": 0,
+            "spd": 22,
+            "spe": 0
+          },
+          "moves": [
+            "地震",
+            "哈欠",
+            "偷懒",
+            "守住"
+          ],
+          "note": "队伍的核心防御枢纽，负责承受攻击、制造有利换人机会和控制对局节奏。物理防御调整为配合2次吃剩的东西回复后，96%概率承受固执Mega火焰鸡的飞膝踢、85%概率承受固执Mega暴飞龙的舍身冲撞；特殊防御调整为配合吃剩的东西后，2次承受内敛Mega路卡利欧Z的波导弹和胆小Mega烈咬陆鲨Z的流星群。确定特防线后将剩余SP投入物理防御，可承受多种等倍高威力攻击。配合伤害计算适时使用守住，既能触发吃剩的东西回复并弥补部分乱数，也能隐蔽自己没有携带吹飞。作者认为这是吃剩的东西河马兽在该规则下非常模板且好用的配置。"
+        },
+        {
+          "pokemon": "路卡利欧",
+          "pokemon_en": "Lucario",
+          "form": "Mega Lucario Z",
+          "item": "路卡利欧进化石Z",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 1,
+            "atk": 0,
+            "def": 0,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "波导弹",
+            "铁蹄光线",
+            "恶之波动",
+            "真空波"
+          ],
+          "note": "队伍的核心Mega攻击手与主要进攻轴。追求最大火力将特攻拉满，速度拉满（正速度性格线）以超车130种族值宝可梦并提高Mega路卡利欧Z内战先手机会；余数分配至HP与特防，避免使用铁蹄光线时奇数HP多扣1点，并调整内战真空波的乱数。作者指出，路卡利欧只要成功强化诡计便极难被除讲究围巾外的对手挡下，因此对手在不利对位也常顾忌诡计而选择留场，使其容易在有利对位直接击倒对手。本配置采用四攻而非强行依赖强化：即使面对能吃下诡计后加农光线的特防型河马兽，也可通过波导弹+铁蹄光线处理，面对西狮海壬也有约75%概率通过波导弹+铁蹄光线突破，更侧重稳健连续进攻与控场。"
+        },
+        {
+          "pokemon": "幽尾玄鱼",
+          "pokemon_en": "Basculegion",
+          "form": null,
+          "item": "神秘水滴",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 12,
+            "atk": 31,
+            "def": 22,
+            "spa": 0,
+            "spd": 1,
+            "spe": 0
+          },
+          "moves": [
+            "波动冲",
+            "快速折返",
+            "潜灵奇袭",
+            "水流喷射"
+          ],
+          "note": "路卡利欧的重要搭档，负责处理威胁路卡利欧的火属性与地面属性宝可梦，各项能力与路卡利欧高度契合，便于展开连续进攻。特防调整为确定承受胆小赛富豪的暗影球，攻击投入使波动冲+水流喷射有约98%概率击倒少量HP投资的Mega路卡利欧Z，剩余SP投入物理防御。舍弃墓前招式而选择潜灵奇袭，以应对速度较慢或携带气势披带的西狮海壬。"
+        },
+        {
+          "pokemon": "魔幻假面喵",
+          "pokemon_en": "Meowscarada",
+          "form": null,
+          "item": "生命宝珠",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 1,
+            "atk": 32,
+            "def": 3,
+            "spa": 0,
+            "spd": 0,
+            "spe": 30
+          },
+          "moves": [
+            "千变万花",
+            "三旋击",
+            "雷电拳",
+            "踢倒"
+          ],
+          "note": "针对难缠阵容派出的突破手，在有利对位直接施加进攻压力。路卡利欧体系必须切断超能力属性连贯打击，魔幻假面喵作为恶属性宝可梦且面对西狮海壬不处明显劣势，契合持续进攻的构筑思路。攻击拉满，速度调整至超车满速（正速度性格）Mega暴飞龙与巴布土拨，剩余SP分配至HP与物理防御，使承受生命宝珠戟脊龙冰砾的概率最大化（约69%）。"
+        },
+        {
+          "pokemon": "铝钢桥龙",
+          "pokemon_en": "Archaludon",
+          "form": null,
+          "item": "文柚果",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 32,
+            "atk": 0,
+            "def": 4,
+            "spa": 5,
+            "spd": 25,
+            "spe": 0
+          },
+          "moves": [
+            "流星群",
+            "十万伏特",
+            "龙尾",
+            "隐形岩"
+          ],
+          "note": "主要针对配合隐形岩与路卡利欧可突破的Mega暴飞龙相关阵容，以及需要隐形岩支援的循环队伍。特攻投资使流星群可击倒满HP的Mega暴飞龙（204以上伤害），物理防御调整为在隐形岩伤害后87.5%概率承受固执Mega暴飞龙+1物攻的地震，特防调整为11的倍数。整体为较标准的配置，通过隐形岩与龙尾制造场地压力并协助路卡利欧推进。"
+        },
+        {
+          "pokemon": "喷火龙",
+          "pokemon_en": "Charizard",
+          "form": "Mega Charizard Y",
+          "item": "喷火龙进化石Y",
+          "ability": null,
+          "nature": null,
+          "sp": {
+            "hp": 22,
+            "atk": 0,
+            "def": 19,
+            "spa": 21,
+            "spd": 0,
+            "spe": 4
+          },
+          "moves": [
+            "喷射火焰",
+            "日光束",
+            "过热",
+            "吼叫"
+          ],
+          "note": "在不破坏队伍外观与整体风格的前提下，用于破解接力棒、光墙与反射壁等强化/场地战术体系的Mega选择。携带吼叫的Mega喷火龙Y在实战中成功应对了预想的墙壁与战术队伍，达到预期表现；不过作者整个赛季都在思考该位置是否存在更优解，认为仍有探讨空间。"
+        }
+      ],
+      "team_selection": {
+        "strategy": "以Mega路卡利欧Z为核心进攻轴，利用河马兽承伤并制造有利对位，由幽尾玄鱼处理路卡利欧难以应对的火属性与地面属性威胁。视对手阵容选出魔幻假面喵或铝钢桥龙补足打击面与场地压制；面对接力棒、光墙与反射壁等战术体系时，选出Mega喷火龙Y通过吼叫打断对手展开。",
+        "combinations": [
+          {
+            "pokemon": [
+              "河马兽",
+              "Mega路卡利欧Z",
+              "幽尾玄鱼"
+            ],
+            "purpose": "核心进攻组合。河马兽负责抗压与制造有利对位，Mega路卡利欧Z负责突破，幽尾玄鱼处理火属性与地面属性威胁。"
+          },
+          {
+            "pokemon": [
+              "河马兽",
+              "Mega路卡利欧Z",
+              "铝钢桥龙"
+            ],
+            "purpose": "针对Mega暴飞龙相关阵容，以及需要隐形岩配合推进的循环队伍。"
+          },
+          {
+            "pokemon": [
+              "魔幻假面喵",
+              "Mega路卡利欧Z",
+              "幽尾玄鱼"
+            ],
+            "purpose": "应对常规核心组合较难处理的阵容，依靠魔幻假面喵创造有利对位并维持持续进攻。"
+          },
+          {
+            "pokemon": [
+              "Mega喷火龙Y",
+              "河马兽",
+              "灵活补位"
+            ],
+            "purpose": "针对接力棒、光墙与反射壁等战术体系，利用吼叫破坏对手的强化与场地布局。"
+          }
+        ],
+        "matchup_adjustments": [
+          {
+            "opponent": "Mega暴飞龙",
+            "pokemon": [
+              "河马兽",
+              "铝钢桥龙"
+            ],
+            "reason": "河马兽凭借物理耐久与回复/控场承压，铝钢桥龙利用隐形岩配合路卡利欧突破及流星群施压。"
+          },
+          {
+            "opponent": "火属性和地面属性攻击手",
+            "pokemon": [
+              "幽尾玄鱼",
+              "Mega路卡利欧Z"
+            ],
+            "reason": "幽尾玄鱼能有效应对Mega路卡利欧Z的主要属性弱点，并与之形成连续进攻。"
+          },
+          {
+            "opponent": "西狮海壬",
+            "pokemon": [
+              "魔幻假面喵",
+              "幽尾玄鱼"
+            ],
+            "reason": "魔幻假面喵面对西狮海壬不处明显劣势且具备超能力抗性/恶属性价值，幽尾玄鱼通过潜灵奇袭应对较慢或携带气势披带的西狮海壬。"
+          },
+          {
+            "opponent": "接力棒、光墙、反射壁体系",
+            "pokemon": [
+              "Mega喷火龙Y"
+            ],
+            "reason": "利用吼叫破坏对手的强化能力与场地/战术展开。"
+          }
+        ]
+      },
+      "summary": "这是一支以Mega路卡利欧Z为核心的单打进攻型平衡队，取得当季最终第4名。河马兽负责抗压、制造有利对位与控场，幽尾玄鱼解决路卡利欧害怕的火属性与地面属性威胁，魔幻假面喵针对难缠阵容打开局面，铝钢桥龙提供隐形岩与循环支援，Mega喷火龙Y则用于破解接力棒与墙壁等战术。作者在当前规则下的核心心得是：单纯撒出隐形岩却陷入人数劣势并不划算，因为Mega暴飞龙与Mega路卡利欧Z在取得人数优势后滚雪球能力极强，应优先争取击倒与人数优势，而非执着于铺设隐形岩。"
+    },
+    {
+      "author": "ムー",
+      "title": "M-7 第16名 毒菱",
+      "date": "2026-11-30",
+      "player": "Reply",
+      "code": "HXF8169AP5",
+      "summary": "M-7 单打最终第16名队伍，核心思路是通过超级暴飞龙、河马兽与手动毒菱晶光花构建高数值循环体系。晶光花主动撒毒菱，河马兽利用哈欠、守住和偷懒持续制造场地伤害，超级暴飞龙负责突破具甲武者和幽尾玄鱼等难处理目标。超级路卡利欧Z提供第二 Mega 进攻轴，魔幻假面喵针对水属性洛托姆并补充恶属性攻击，超坏星则通过光墙和高特耐补足特殊防守。队伍强调毒菱消耗、高质量轮转和双 Mega 进攻压力，而不是单纯依赖撒钉后被动循环。主要弱点包括魔法师（マフォクシー）、携带替身的暴飞龙，以及替身加剑舞的超级烈咬陆鲨Z。",
+      "team": [
+        {
+          "species": "Glimmora",
+          "slug": "glimmora",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Toxic Debris",
+          "nature": "Timid",
+          "evs": {
+            "hp": 1,
+            "def": 1,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Sludge Bomb",
+            "Mud Shot",
+            "Stealth Rock",
+            "Toxic Spikes"
+          ],
+          "types": [
+            12,
+            7
+          ],
+          "note": "采用手动毒菱配置，而不是常见的纯攻击型晶光花。泥巴射击配合毒菱，可以打乱对手原本的处理计划。例如面对铝钢桥龙与河马兽组合时，即使对手试图快速击倒晶光花，也可能被泥巴射击和毒菱反制。作者希望通过主动撒毒菱掌握战术展开，而不是依赖对手攻击触发毒满地。"
+        },
+        {
+          "species": "Hippowdon",
+          "slug": "hippowdon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Sand Stream",
+          "nature": "Impish",
+          "evs": {
+            "hp": 32,
+            "def": 12,
+            "spd": 21,
+            "spe": 1
+          },
+          "moves": [
+            "Earthquake",
+            "Yawn",
+            "Protect",
+            "Slack Off"
+          ],
+          "types": [
+            8
+          ],
+          "note": "队伍的核心耐久枢纽，主要负责应对路卡利欧及其相关进攻组合。采用偏特耐配置，同时保留一定物理耐久。守住与偷懒配合扬沙和毒菱，可以持续累积场地伤害；哈欠则迫使对手交换，让毒菱发挥作用。作者还指出，这套配置能够利用守住和偷懒造成的沙暴固定伤害，处理携带替身的超级烈咬陆鲨Z。"
+        },
+        {
+          "species": "Salamence",
+          "slug": "mega-salamence",
+          "isMega": true,
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "megaAbilityEn": "Aerilate",
+          "nature": "Naive",
+          "evs": {
+            "hp": 5,
+            "atk": 13,
+            "def": 3,
+            "spa": 20,
+            "spe": 25
+          },
+          "moves": [
+            "Draco Meteor",
+            "Double-Edge",
+            "Flamethrower",
+            "Roost"
+          ],
+          "types": [
+            14,
+            9
+          ],
+          "note": "队伍的主要 Mega 进攻核心，采用双刀配置。作者选择超级暴飞龙，是因为它能够有效压制具甲武者和幽尾玄鱼等难以处理的目标。龙舞型容易在面对具甲武者时陷入猜拳，因此改用双刀配置，通过流星群直接施压。喷射火焰针对钢铠鸦等目标，舍身冲撞提供物理爆发，羽栖则补充续航。SP 分配考虑了 HP 的 16n-1、超级路卡利欧速度线，以及特攻招式的具体击倒概率。"
+        },
+        {
+          "species": "Lucario",
+          "slug": "mega-lucario-z",
+          "isMega": true,
+          "item": "Lucarionite Z",
+          "ability": "Inner Focus",
+          "megaAbilityEn": "Aura Guard",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Aura Sphere",
+            "Steel Beam",
+            "Dark Pulse",
+            "Nasty Plot"
+          ],
+          "types": [
+            6,
+            16
+          ],
+          "note": "第二 Mega 进攻核心，主要补足队伍对魔幻假面喵和戟脊龙的处理能力，同时利用诡计与铁蹄光线突破受队。作者特别强调，诡计加铁蹄光线能够对西狮海壬、河马兽等目标形成有效压力。采用满特攻、满速度配置，是标准的高速特殊强化型构筑。"
+        },
+        {
+          "species": "Meowscarada",
+          "slug": "meowscarada",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Protean",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Flower Trick",
+            "Foul Play",
+            "Play Rough",
+            "Sucker Punch"
+          ],
+          "types": [
+            4,
+            15
+          ],
+          "note": "主要针对洛托姆体系，同时补足队伍的恶属性攻击和超能力属性抗性需求。作者指出，暴飞龙与路卡利欧组合容易受到水属性洛托姆牵制，因此选择生命宝珠魔幻假面喵，通过高威力攻击减少被伏特替换和鬼火牵制的风险。欺诈配合生命宝珠，能够对钢属性和具甲武者等目标施加压力。作者选择嬉闹而不是三旋击，主要考虑命中率。"
+        },
+        {
+          "species": "Toxapex",
+          "slug": "toxapex",
+          "isMega": false,
+          "item": "Light Clay",
+          "ability": "Regenerator",
+          "nature": "Calm",
+          "evs": {
+            "hp": 32,
+            "def": 6,
+            "spd": 28
+          },
+          "moves": [
+            "Infestation",
+            "Light Screen",
+            "Haze",
+            "Recover"
+          ],
+          "types": [
+            7,
+            2
+          ],
+          "note": "队伍的特殊耐久补位，主要解决西狮海壬等特殊进攻手缺少稳定换入点的问题。光墙配合河马兽，改善队伍面对赛富豪时的对局；同时利用黑雾阻止对手强化，自我再生维持自身状态。作者还提到，这只超坏星能够补足队伍面对甲贺忍蛙等不常见但难以处理的目标时的应对能力。由于携带光之黏土而非剩饭，因此将 HP 和特防投入较高。"
+        }
+      ]
+    },
+    {
+      "author": "さにー",
+      "title": "M-7 第12名 呆呆王",
+      "date": "2026-11-30",
+      "player": "カルメやき",
+      "code": "SEMFGWJFD2",
+      "summary": "M-7 单打最终第12名，Rating 2476。队伍以抗地果伽勒尔呆呆王为核心先发，利用高耐久、再生力和戏法空间回避复杂的首发猜拳，再将超级具甲武者作为主要强化进攻手。气势披带烈咬陆鲨负责隐形岩与喷火龙针对，月亮伊布负责物理防守、剧毒消耗和吼叫反强化，气球赛富豪提供特殊破盾与清除浓雾免疫，超级喷火龙Y则作为补位 Mega，利用晴天强化队伍整体协同。基本选出为伽勒尔呆呆王、月亮伊布和一只 Mega 核心；面对喷火龙时优先选出烈咬陆鲨。队伍的主要缺陷是隐形岩压力较大，尤其超级喷火龙Y缺少清除浓雾支持；强化型赛富豪和火焰鸡等物理进攻手也可能造成困难。",
+      "team": [
+        {
+          "species": "Slowking-Galar",
+          "slug": "slowking-galarian",
+          "isMega": false,
+          "item": "Shuca Berry",
+          "ability": "Regenerator",
+          "nature": "Modest",
+          "evs": {
+            "hp": 32,
+            "def": 3,
+            "spa": 18,
+            "spd": 13
+          },
+          "moves": [
+            "Sludge Bomb",
+            "Flamethrower",
+            "Ice Beam",
+            "Trick Room"
+          ],
+          "types": [
+            7,
+            10
+          ],
+          "note": "队伍的核心先发与戏法空间启动者。作者希望利用抗地果和高特殊耐久，让它面对烈咬陆鲨等多数对手时都能保证行动机会，同时凭借毒属性和特殊耐久稳定应对西狮海壬、花洁夫人等妖精属性目标。招式覆盖毒、火、冰三种属性，分别处理妖精、钢和龙属性对手。戏法空间用于扭转速度局面，为超级具甲武者创造强化进攻机会。再生力使其可以在完成初期任务后主动撤退，之后再度上场。作者常用的胜利路线是先发伽勒尔呆呆王，利用再生力轮转确认对手选出，再由 Mega 核心削弱对手，最后在戏法空间下完成清场。"
+        },
+        {
+          "species": "Golisopod",
+          "slug": "mega-golisopod",
+          "isMega": true,
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "megaAbilityEn": "Tough Claws",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 29,
+            "atk": 32,
+            "spe": 5
+          },
+          "moves": [
+            "Leech Life",
+            "Drill Run",
+            "Sucker Punch",
+            "Bulk Up"
+          ],
+          "types": [
+            11,
+            16
+          ],
+          "note": "队伍的主要物理强化核心。作者选择健美型而不是剑舞型，利用超级进化后的高种族值与硬爪特性，通过健美同时提升攻击和物理防御。吸血提供稳定输出与回复，直冲钻针对赛富豪、坚盾剑怪和超坏星，突袭则用于先制收割幽尾玄鱼等目标。健美还使其在面对铁壁巨金怪、河马兽等物理防守型宝可梦时，有机会通过持续强化突破。作者原本希望利用具甲武者的虫属性招式压制恶属性对手，但最终没有携带迎头一击，原因是招式格不足。因为环境里 63 速的具甲武者同速太常见，所以专门拉了 5 点速度超车同类；"
+        },
+        {
+          "species": "Garchomp",
+          "slug": "garchomp",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Rough Skin",
+          "nature": "Jolly",
+          "evs": {
+            "atk": 32,
+            "spd": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Earthquake",
+            "Rock Tomb",
+            "Dragon Tail",
+            "Stealth Rock"
+          ],
+          "types": [
+            14,
+            8
+          ],
+          "note": "队伍的撒钉手与喷火龙针对位。气势披带保证其在面对喷火龙X的龙属性攻击时有行动机会。隐形岩限制喷火龙等依赖交换的宝可梦，岩石封锁可以惩罚喷火龙留场，龙尾则用于阻止对手强化并制造交换伤害。地震提供稳定的本系输出，同时压制坚盾剑怪和赛富豪。作者特别指出，面对热风洛托姆时也会优先考虑烈咬陆鲨，通过隐形岩和龙尾持续削弱对手。攻击与速度满配，剩余 SP 投入特防。"
+        },
+        {
+          "species": "Umbreon",
+          "slug": "umbreon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Synchronize",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Foul Play",
+            "Toxic",
+            "Roar",
+            "Moonlight"
+          ],
+          "types": [
+            15
+          ],
+          "note": "队伍的泛用物理防守成员，同时承担反强化和消耗任务。与伽勒尔呆呆王组成轮转核心，利用欺诈惩罚高攻击物理手，剧毒消耗耐久型对手，吼叫打断接力棒和其他强化展开，月光提供回复。作者将其作为应对超级暴飞龙的重要成员，但也坦言面对高攻击超级暴飞龙时，月亮伊布的耐久并没有想象中稳定。同步特性还可以反制超级皮可西等依赖异常状态的对手。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Air Balloon",
+          "ability": "Good as Gold",
+          "nature": "Calm",
+          "evs": {
+            "hp": 31,
+            "def": 11,
+            "spd": 20,
+            "spe": 4
+          },
+          "moves": [
+            "Shadow Ball",
+            "Focus Blast",
+            "Nasty Plot",
+            "Recover"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "队伍的特殊破盾手与钢属性补位。气球在未被击破时提供地面免疫，可以针对河马兽等地面属性目标展开诡计强化。暗影球提供本系输出，真气弹针对坚盾剑怪和劈斩司令等目标，诡计提升突破能力，自我再生保证持续作战。黄金之躯使其免疫变化类招式，也能阻止清除浓雾清除己方隐形岩。作者认为它并非特别强力的纯破盾手，但队伍需要一个免疫姆克鹰的近身战等格斗招式、能够阻止清除浓雾的幽灵属性成员，因此最终选择了气球赛富豪。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spa": 2
+          },
+          "moves": [
+            "Flamethrower",
+            "Solar Beam",
+            "Will-O-Wisp",
+            "Roost"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的补位 Mega 选择，同时提供晴天支援。作者最初考虑过 Mega 快龙，但由于队伍协同性不足，最终在赛季最后一天换成鬼火超级喷火龙Y。晴天能够削弱水属性招式，使伽勒尔呆呆王和赛富豪面对西狮海壬时更加稳定，也能提升月亮伊布的月光回复量。喷射火焰提供稳定火力，日光束针对西狮海壬等水属性目标，鬼火削弱超级暴飞龙等物理进攻手，羽栖则提供续航。作者认为喷火龙Y与队伍其他成员的晴天协同效果很好，但临近最终日才投入使用，缺少充分测试，隐形岩对它的限制也成为明显问题。"
+        }
+      ]
+    },
+    {
+      "author": "あらたま",
+      "title": "皮可西 耐久消耗",
+      "date": "2026-11-30",
+      "player_name": "あらたま",
+      "team_code": "JVJHJBXEVG",
+      "team": [
+        {
+          "pokemon": "皮可西",
+          "pokemon_en": "Clefable",
+          "form": null,
+          "item": "吃剩的东西",
+          "ability": "纯朴",
+          "nature": "大胆",
+          "sp": {
+            "hp": 32,
+            "atk": 0,
+            "def": 32,
+            "spa": 0,
+            "spd": 2,
+            "spe": 0
+          },
+          "moves": [
+            "月亮之力",
+            "祈愿",
+            "守住",
+            "宇宙力量"
+          ],
+          "note": null
+        },
+        {
+          "pokemon": "超坏星",
+          "pokemon_en": "Toxapex",
+          "form": null,
+          "item": "文柚果",
+          "ability": "再生力",
+          "nature": "温和",
+          "sp": {
+            "hp": 32,
+            "atk": 0,
+            "def": 2,
+            "spa": 0,
+            "spd": 32,
+            "spe": 0
+          },
+          "moves": [
+            "自我再生",
+            "黑雾",
+            "缠绕",
+            "碉堡"
+          ],
+          "note": null
+        },
+        {
+          "pokemon": "龙头地鼠",
+          "pokemon_en": "Excadrill",
+          "form": null,
+          "item": "气球",
+          "ability": "拨沙",
+          "nature": "固执",
+          "sp": {
+            "hp": 0,
+            "atk": 32,
+            "def": 9,
+            "spa": 0,
+            "spd": 0,
+            "spe": 25
+          },
+          "moves": [
+            "尖角钻",
+            "铁头",
+            "地震",
+            "岩崩"
+          ],
+          "note": null
+        },
+        {
+          "pokemon": "狠辣椒",
+          "pokemon_en": "Scovillain",
+          "form": "超级狠辣椒",
+          "item": "狠辣椒进化石",
+          "ability": "心情不定",
+          "nature": "内敛",
+          "sp": {
+            "hp": 31,
+            "atk": 0,
+            "def": 4,
+            "spa": 20,
+            "spd": 0,
+            "spe": 11
+          },
+          "moves": [
+            "终极吸取",
+            "飞叶风暴",
+            "守住",
+            "喷射火焰"
+          ],
+          "note": null
+        },
+        {
+          "pokemon": "暴飞龙",
+          "pokemon_en": "Salamence",
+          "form": "超级暴飞龙",
+          "item": "暴飞龙进化石",
+          "ability": "威吓 → 飞行皮肤",
+          "nature": "胆小",
+          "sp": {
+            "hp": 1,
+            "atk": 0,
+            "def": 1,
+            "spa": 32,
+            "spd": 0,
+            "spe": 32
+          },
+          "moves": [
+            "巨声",
+            "流星群",
+            "羽栖",
+            "大字爆炎"
+          ],
+          "note": null
+        },
+        {
+          "pokemon": "班基拉斯",
+          "pokemon_en": "Tyranitar",
+          "form": null,
+          "item": "沙沙岩石",
+          "ability": "扬沙",
+          "nature": "慎重",
+          "sp": {
+            "hp": 32,
+            "atk": 0,
+            "def": 2,
+            "spa": 0,
+            "spd": 32,
+            "spe": 0
+          },
+          "moves": [
+            "拍落",
+            "隐形岩",
+            "冰冻拳",
+            "岩石封锁"
+          ],
+          "note": null
+        }
+      ]
+    }
+  ],
+  "doubleteams": [
+    {
+      "player": "panda",
+      "tag": "Justin Tang",
+      "tournament": "",
+      "placement": "",
+      "title": "铁三角 顺风强攻",
+      "date": "2026-12-04",
+      "codes": "CJUBVVNSJL",
+      "source": "manual",
+      "summary": "规则 M-D 双打 12 胜 0 败直冲大师球段位（Rank 4）。队伍以「雷吉铎拉戈 + 赛富豪 + 轰擂金刚猩」为核心铁三角展开构筑：由气势披带风妖精提供先制顺风控速，支援生命宝珠雷吉铎拉戈打出高威力巨龙威能，讲究眼镜赛富豪联防妖精与冰系并补充范围爆发；超级喷火龙Y 与白色香草大狃拉负责清除席多蓝恩、仆刀将军及高耐久妖精等关键阻碍，后排突击背心轰擂金刚猩则充当全队的防御缓冲与击掌奇袭支点。常见选出为风妖精搭配雷吉铎拉戈或赛富豪直接顺风强攻，面对高耐久妖精与钢系阵容时则启用大狃拉或超级喷火龙Y 率先破局。",
+      "team": [
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "evs": {
+            "def": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Dragon Energy",
+            "Protect"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍铁三角之一与绝对爆发核心。龙颚特性配合生命宝珠令满血巨龙威能具备极强的推队能力，流星群可强行突破高耐久喷火龙等目标，大地之力则能一击解决席多蓝恩等钢属性威胁。胆小满速（145）既可压制固执洗翠风速狗与爽朗戟脊龙，也能在顺风下超越固执泼沙龙头地鼠。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Modest",
+          "evs": {
+            "hp": 28,
+            "def": 14,
+            "spa": 3,
+            "spe": 21
+          },
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Scorching Sands",
+            "Protect"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的超级进化核心与晴天破钢手。日照特性大幅强化热风与火系气象球，压制钢系防线并夺回雨天控制权；第四招选择热沙大地专门狙杀环境热门席多蓝恩。能力点重点强化物理耐久（181 HP / 112 防御），提升岩崩抗性并可大概率吃下黑色眼镜仆刀将军 +2 突袭，141 速度在顺风下足以超车固执沙暴龙头地鼠。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "evs": {
+            "hp": 27,
+            "def": 9,
+            "spa": 17,
+            "spd": 1,
+            "spe": 12
+          },
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Power Gem",
+            "Trick"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "队伍铁三角之一。完美联防雷吉铎拉戈畏惧的妖精、冰属性攻击并封锁敌方大狃拉。能力点采取重耐久配比（189 HP / 124 防御）可稳定吃下烈咬陆鲨地震等重击，187 特攻踩中性格增幅点，116 速度可在顺风下配合围巾对位抢先手。力量宝石可秒杀超级喷火龙Y，戏法则用于限制空间手或锁死仆刀将军的突袭。"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 20,
+            "spe": 30
+          },
+          "moves": [
+            "Close Combat",
+            "Rock Tomb",
+            "Gunk Shot",
+            "Protect"
+          ],
+          "types": [
+            6,
+            7
+          ],
+          "note": "队伍的破盾利器与顺风内战对策手。近身战负责重创仆刀将军与席多蓝恩，垃圾射击则能直接秒杀针对剋命爪拉过耐久的永恒之花花叶蒂、仙子伊布等妖精，为雷吉铎拉戈扫清障碍。白色香草除抵消近身战降防与威吓外，还能在吃到雷吉艾勒奇电网时瞬间消除降速并触发轻装翻倍提速；岩石封锁兼顾打喷火龙与副控速。170 速度比满速爽朗烈咬陆鲨快 1 点，187 攻击踩中增幅阈值。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Encore",
+            "Protect"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "全队进攻运转的速度引擎。恶作剧之心搭配气势披带保证开出顺风，赋予雷吉铎拉戈、内敛赛富豪与超级喷火龙Y 稳定的先手权；先制再来一次可以有效惩罚对手守住、变化技并在顺风内战中抢占先机，月亮之力则提供稳定的妖精系压制。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 32,
+            "atk": 15,
+            "spd": 6,
+            "spe": 13
+          },
+          "moves": [
+            "Wood Hammer",
+            "High Horsepower",
+            "Grassy Glide",
+            "Fake Out"
+          ],
+          "types": [
+            4
+          ],
+          "note": "队伍铁三角之一与后排防御中枢。突击背心配合 207 HP 与青草场地为偏脆的强攻阵容提供关键的联防缓冲，通过击掌奇袭与青草滑梯协助重夺局面控制权。放弃急速折返以免轮转时让风妖精破披带或令雷吉铎拉戈损血，改带十万马力兼顾对席多蓝恩等钢系的打击面；176 攻击踩中增幅点，118 速度恰好超越满速内敛大嘴鸥。"
+        }
+      ]
+    },
+    {
+      "player": "Brian",
+      "tag": "Brian",
+      "tournament": "",
+      "placement": "",
+      "title": "精神场地 轻装大狃拉",
+      "date": "2026-12-03",
+      "codes": "D5A56GBVP5",
+      "source": "manual",
+      "summary": "《Pokémon Champions》无超级进化成员打上大师球级的双打构筑。队伍以「讲究围巾雷吉铎拉戈 + 精神种子大狃拉 + 爱管侍（雌性）」为核心轴：爱管侍铺设精神场地封锁先制招式，同时让大狃拉触发精神种子 + 轻装提速，并保护满血雷吉铎拉戈打出高威力巨龙威能；此外还配置了「风妖精围攻 + 代拉基翁正义之心」的强化爆发轴，以及讲究眼镜赛富豪提供顺风下的高额范围输出与戏法干扰。",
+      "team": [
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Choice Scarf",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Dragon Energy",
+            "Draco Meteor",
+            "Dragon Pulse",
+            "Earth Power"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍的主要高速特攻清场核心。胆小性格配合讲究围巾确保先手权，依靠龙颚特性加成和爱管侍的精神场地保护，尽量在满血状态下打出高威力巨龙威能；残血时改用龙之波动稳定输出，流星群负责高额单点突破，大地之力则用于处理钢与火属性盲点。"
+        },
+        {
+          "species": "Indeedee",
+          "slug": "indeedee-female",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Psychic",
+            "Helping Hand",
+            "Follow Me",
+            "Protect"
+          ],
+          "types": [
+            10,
+            0
+          ],
+          "note": "队伍的核心辅助与场地支点（雌性）。精神制造者出场铺设精神场地，不仅能阻止击掌奇袭等先制招式以保护雷吉铎拉戈血线，还能直接触发大狃拉的精神种子。悠闲（+防御 -速度）极限物理耐久搭配凸凸头盔，配合看我嘛吸收物理攻击并反弹伤害，帮助则能进一步拔高雷吉铎拉戈或赛富豪的爆发。"
+        },
+        {
+          "species": "Terrakion",
+          "slug": "terrakion",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Justified",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Sacred Sword",
+            "Rock Slide",
+            "Protect",
+            "Quick Guard"
+          ],
+          "types": [
+            12,
+            6
+          ],
+          "note": "队伍的物理爆发手与围攻强化核心。正义之心配合风妖精的围攻可在单回合内大幅提升攻击，搭配生命宝珠与圣剑、岩崩打出极强突破力；自带的快速防守在精神场地被对手覆盖或爱管侍未出场时，也能有效掩护全队防备先制招式。"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Rock Tomb",
+            "Throat Chop"
+          ],
+          "types": [
+            6,
+            7
+          ],
+          "note": "精神场地体系的高速物理王牌。在爱管侍铺出的精神场地下立刻消耗精神种子，同时获得特防 +1 与轻装速度翻倍，因此可以安心选择固执性格拉满 200 攻击。剋命爪与近身战提供双本压制，岩石封锁用于控速，地狱突刺可针对幽灵、超能力目标及声音类招式。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Good as Gold",
+          "nature": "Timid",
+          "evs": {
+            "hp": 1,
+            "def": 1,
+            "spa": 31,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Power Gem",
+            "Trick"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "队伍的钢/幽灵属性特攻重炮手。利用黄金之躯免疫变化类干扰，在风妖精顺风或爱管侍看我嘛掩护下，通过讲究眼镜淘金潮与暗影球打出高额伤害；力量宝石补充火、飞行等打击面，戏法可用于限制对手的耐久盾牌或空间启动手。能力点采用 1/1/31/1/32 的细节分配以兼顾实数与效率。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Beat Up",
+            "Protect"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "队伍的先制顺风手与围攻启动器。恶作剧之心搭配气势披带保证稳定开出顺风，为代拉基翁与赛富豪创造高速输出窗口；面对合适对局时可对代拉基翁使用围攻直接触发多段正义之心。月亮之力保留自身对龙与恶属性的威胁，守住则用来防备对手击掌奇袭或针对性集火。"
+        }
+      ]
+    },
+    {
+      "player": "OGAlbina",
+      "tag": "Owen",
+      "tournament": "",
+      "placement": "",
+      "title": "顺风 + 戏法空间 双速轴",
+      "date": "2026-12-03",
+      "codes": "VY125UDV9L",
+      "source": "manual",
+      "summary": "《Pokémon Champions》双打「顺风 + 戏法空间」双速轴高火力构筑。队伍以风妖精的先制顺风配合内敛讲究眼镜雷吉铎拉戈、生命宝珠赛富豪与超级喷火龙Y组成高速范围爆破轴，利用超级喷火龙Y的晴天热风/气象球与日光束精准清除钢属性与水/岩属性盲点；同时配置奇麒麟（尾甲特性封锁击掌奇袭与突袭等先制招式，保护雷吉铎拉戈满血输出）与突击背心仆刀将军组成反空间/中低速后手收割轴，兼顾火力上限与对局容错率。",
+      "team": [
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Dragon's Maw",
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "spd": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Dragon Energy",
+            "Draco Meteor",
+            "Dragon Pulse",
+            "Earth Power"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍的极致爆发核心。放弃速度性格改用内敛（+特攻 -攻击）配合讲究眼镜与龙颚特性，在风妖精顺风或奇麒麟尾甲掩护、帮助加成下打出极高威力的巨龙威能；残血时切换龙之波动，流星群处理高耐久单点，大地之力打击钢属性目标。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "evs": {
+            "def": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Protect",
+            "Make It Rain",
+            "Shadow Ball",
+            "Power Gem"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "队伍的灵活特攻副核。携带生命宝珠而不是讲究类道具，保留守住以灵活应对双点集火并配合队友控速切换；内敛满特攻（203）搭配淘金潮与暗影球压制妖精及幽灵对手，力量宝石专门针对喷火龙、火神蛾等火/飞行目标。"
+        },
+        {
+          "species": "Kingambit",
+          "slug": "kingambit",
+          "isMega": false,
+          "item": "Assault Vest",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 32,
+            "atk": 20,
+            "def": 11,
+            "spd": 2,
+            "spe": 1
+          },
+          "moves": [
+            "Iron Head",
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Low Kick"
+          ],
+          "types": [
+            15,
+            16
+          ],
+          "note": "队伍的物理重装核心与威吓反制手。不服输特性有效震慑炽焰咆哮虎等威吓轮转手；重 HP 兼顾物耐与特防背心的细节分配配合戏法空间与突袭，使其在残局与空间对局中极具统治力，铁头、仆刀与踢倒兼顾对妖精、幽灵及重型恶/钢目标的打击。"
+        },
+        {
+          "species": "Farigiraf",
+          "slug": "farigiraf",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "moves": [
+            "Psychic",
+            "Hyper Voice",
+            "Trick Room",
+            "Helping Hand"
+          ],
+          "types": [
+            0,
+            10
+          ],
+          "note": "全队至关重要的防御与反先制支点。尾甲特性直接封锁对手击掌奇袭、青草滑梯和突袭，保驾护航满血雷吉铎拉戈与超级喷火龙Y；大胆（+防御 -攻击）32/32/2 耐久分配搭配文柚果提供扎实站场能力，既可用帮助提升队友爆发，也能开出戏法空间配合仆刀将军或反制对手顺风。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Encore",
+            "Protect"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "队伍的高速控场启动器。恶作剧之心搭配气势披带稳定开出顺风，让内敛的雷吉铎拉戈、赛富豪与超级喷火龙Y全面超速敌方中高速阵容；先制再来一次能精准惩罚对手守住或变化技，月亮之力提供稳定消耗，守住防止首回合被双击掌秒杀。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Modest",
+          "evs": {
+            "hp": 12,
+            "def": 17,
+            "spa": 13,
+            "spe": 24
+          },
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Solar Beam",
+            "Protect"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍唯一的超级进化核心与晴天输出手。进化后凭借日照特性大幅强化热风与晴天 100 威力气象球，能够迅速融化雷吉铎拉戈惧怕的钢属性防线，并用日光束反制水与岩石系威胁。能力点兼顾 HP 与物理耐久（165/115），144 速度确保在常规中速线及顺风下拥有良好出手权。"
+        }
+      ]
+    },
+    {
+      "player": "ピヨリリィ",
+      "tag": "piyolily",
+      "tournament": "",
+      "placement": "",
+      "title": "精神场地 超能爆破",
+      "date": "2026-12-03",
+      "codes": "NUYMUXX0MA",
+      "source": "manual",
+      "summary": "《Pokémon Champions》「超能爆破」双打特攻强攻构筑。全队围绕爱管侍（雌性）的精神场地与双广域战力输出手（红莲铠骑、超级沙奈朵）展开：经典套路可由讲究围巾幽尾玄鱼（雌性）对队友红莲铠骑使用快速折返，低伤触发弱点保险与碎裂铠甲（特攻 +2、速度 +2）的同时换入爱管侍铺场，直接打出超高威力广域战力爆破全场；此外还有风妖精先制顺风配合讲究眼镜雷吉铎拉戈的巨龙威能，以及爱管侍戏法空间作为对顺风内战/高速队的反制手段。",
+      "team": [
+        {
+          "species": "Armarouge",
+          "slug": "armarouge",
+          "isMega": false,
+          "item": "Weakness Policy",
+          "ability": "Weak Armor",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Expanding Force",
+            "Armor Cannon",
+            "Destiny Bond",
+            "Endure"
+          ],
+          "types": [
+            1,
+            10
+          ],
+          "note": "队伍的核心「超能爆破」主力。携带弱点保险搭配碎裂铠甲，可通过幽尾玄鱼（雌性）的快速折返主动触发，瞬间获得特攻 +2 与速度 +2 并在场地掩护下用广域战力或铠农炮清场；即使面对不利局面，也能利用挺住稳吃弱点伤害触发双加成，或利用高速同命强行带走对手核心。"
+        },
+        {
+          "species": "Indeedee",
+          "slug": "indeedee-female",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "evs": {
+            "hp": 32,
+            "def": 25,
+            "spd": 9
+          },
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Follow Me",
+            "Helping Hand"
+          ],
+          "types": [
+            10,
+            0
+          ],
+          "note": "超能体系的场地与掩护核心（雌性）。精神制造者出场铺设精神场地，强化红莲铠骑与超级沙奈朵的广域战力并封锁对手击掌奇袭等先制技。大胆性格配合 32/25/9 混耐分配与凸凸头盔，利用看我嘛吸收火力并反弹物理接触伤害；帮助进一步拔高爆发线，戏法空间则用来反制敌方顺风。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "def": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Endeavor",
+            "Encore",
+            "Tailwind"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "队伍的控速与干扰支点。恶作剧之心搭配气势披带保证开出顺风，支援讲究眼镜雷吉铎拉戈、超级沙奈朵等输出手先手压制。吃下攻击触发气势披带至 1 HP 后，可配合高速蛮干强行削减高耐久目标血线；再来一次能有效惩罚对手的守住或强化招式，月亮之力提供稳定本系补刀。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-female",
+          "isMega": false,
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Timid",
+          "evs": {
+            "def": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Muddy Water",
+            "Flip Turn",
+            "Shadow Ball",
+            "Ice Beam"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "note": "兼具高速游击与战术触发功能的特攻打手（雌性）。胆小减攻性格配合讲究围巾，对队友红莲铠骑使用快速折返时能以最小自伤触发碎裂铠甲和弱点保险，同时安全换上后排爱管侍铺开精神场地。在常规输出端则依靠适应力加持下的浊流、暗影球与冰冻光束进行中高速收割与克制打击。"
+        },
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Dragon Energy",
+            "Draco Meteor",
+            "Dragon Pulse",
+            "Earth Power"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍的第二核武器。携带讲究眼镜并配合龙颚特性，在风妖精顺风或爱管侍帮助/看我嘛掩护下，满血巨龙威能拥有极恐怖的范围毁灭力；残血转用龙之波动，单体爆发依赖流星群，大地之力用来穿透惧怕龙系的钢属性防线（与超能轴形成强力双重压力）。"
+        },
+        {
+          "species": "Gardevoir",
+          "slug": "mega-gardevoir",
+          "isMega": true,
+          "item": "Gardevoirite",
+          "ability": "Trace",
+          "megaAbilityEn": "Pixilate",
+          "nature": "Timid",
+          "evs": {
+            "def": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Expanding Force",
+            "Hyper Voice",
+            "Calm Mind",
+            "Protect"
+          ],
+          "types": [
+            10,
+            17
+          ],
+          "note": "队伍唯一的超级进化核心。超级进化前可用复制特性伺机偷取威吓、顺风/场地相关特性，进化后凭借妖精皮肤将巨声转化为高威力妖精属性范围技，并与红莲铠骑、爱管侍共同发挥广域战力的超能爆破威力。面对偏慢或消耗队伍时可通过冥想强化接管比赛，守住提供标准保活。"
+        }
+      ]
+    },
+    {
+      "player": "Alex",
+      "tag": "LenVGC",
+      "tournament": "",
+      "placement": "",
+      "title": "马桶王全家桶（六雷吉）",
+      "date": "2026-12-03",
+      "codes": "U7E9PN72XC",
+      "source": "manual",
+      "summary": "《Pokémon Champions》「马桶王全家桶」纯主题娱乐/情怀双打构筑，集齐雷吉奇卡斯、丰缘三神柱与伽勒尔双柱共计六只雷吉系列宝可梦（无超级进化）。由于全队缺乏顺风与戏法空间，战术上高度依赖雷吉艾勒奇的电网、雷吉艾斯的冰冻之风与雷吉奇卡斯的电磁波进行多维度降速控场，再由雷吉奇卡斯提供广域防守掩护生命宝珠雷吉铎拉戈与讲究头带雷吉洛克输出，残局则可交由铁壁扑击型雷吉斯奇鲁接管。",
+      "team": [
+        {
+          "species": "Regigigas",
+          "slug": "regigigas",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Slow Start",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Protect",
+            "Crush Grip",
+            "Thunder Wave",
+            "Wide Guard"
+          ],
+          "types": [
+            0
+          ],
+          "note": "队伍的辅助与掩护位。受限于慢启动特性前 5 回合攻速减半，因此主要承担辅助职责：利用广域防守保护全队免受地震、岩崩、热风、巨龙威能等范围技伤害，电磁波提供控速与麻痹干扰，守住配合文柚果尽量拖过慢启动回合，之后再用本系捏碎补充伤害。"
+        },
+        {
+          "species": "Regirock",
+          "slug": "regirock",
+          "isMega": false,
+          "item": "Choice Band",
+          "ability": "Clear Body",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Stone Edge",
+            "Rock Slide",
+            "Superpower",
+            "Ice Punch"
+          ],
+          "types": [
+            12
+          ],
+          "note": "队伍的物理重炮手。恒净之躯使其完全免疫炽焰咆哮虎等威吓手的降攻干扰，携带讲究头带最大化岩石属性单点（尖石攻击）与范围（岩崩）压制力；蛮力针对钢/恶属性目标，冰冻拳则补充对地面、龙与飞行系的打击面。"
+        },
+        {
+          "species": "Regice",
+          "slug": "regice",
+          "isMega": false,
+          "item": "Assault Vest",
+          "ability": "Ice Body",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Focus Blast",
+            "Mirror Coat"
+          ],
+          "types": [
+            5
+          ],
+          "note": "队伍的特殊耐久盾牌与辅助控速手。突击背心进一步放大其 200 种族值的超高特防，站场用冰冻之风群体减速辅助队友抢先手，冰冻光束提供稳定冰系输出，真气弹补盲钢与岩石目标，镜面反射则可强行反杀高爆发特攻手。"
+        },
+        {
+          "species": "Registeel",
+          "slug": "registeel",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Clear Body",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Protect",
+            "Heavy Slam",
+            "Body Press",
+            "Iron Defense"
+          ],
+          "types": [
+            16
+          ],
+          "note": "队伍的残局强化核心。恒净之躯避免被对手削弱能力，通过铁壁叠高防御后使用扑击打出高额物理输出，配合吃剩的东西与守住进行持久耗血；重磅冲撞则专门应对惧怕钢系的妖精属性对手。"
+        },
+        {
+          "species": "Regieleki",
+          "slug": "regieleki",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Transistor",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Protect",
+            "Thunderbolt",
+            "Volt Switch",
+            "Electroweb"
+          ],
+          "types": [
+            3
+          ],
+          "note": "队伍的第一高速手与控速核心。极高速度种族配合气势披带保证至少一次稳定出手，通过电网稳定压低对手双核速度以掩护全队输出；十万伏特在电晶体加成下极具威胁，伏特替换提供灵活游击，守住防止被击掌奇袭破掉披带。"
+        },
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Dragon's Maw",
+          "nature": "",
+          "evs": {},
+          "moves": [
+            "Protect",
+            "Dragon Energy",
+            "Draco Meteor",
+            "Earth Power"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍的特攻范围爆发核心。携带生命宝珠而不是讲究类道具，保留守住以配合雷吉艾勒奇或雷吉艾斯的控速轮转；在龙颚加成下，巨龙威能与流星群提供全队最高级别的爆发伤害，大地之力则用来打击钢和岩石系盲点。"
+        }
+      ]
+    },
+    {
+      "player": "エルム",
+      "tag": "エルム",
+      "tournament": "",
+      "placement": "",
+      "title": "超级喷火龙Y 双晴天顺风",
+      "date": "2026-12-03",
+      "codes": "3WR6JUQP5W",
+      "source": "manual",
+      "summary": "《Pokémon Champions》双打晴天顺风强攻构筑。队伍以超级喷火龙Y与携带大晴天的风妖精构建双晴天控制体系，支援引火席多蓝恩打出高威力热风并覆盖对手雨天/沙暴；在风妖精先制顺风掩护下，龙之牙雷吉铎拉戈、生命宝珠烈咬陆鲨与内敛超级喷火龙Y组成多属性范围压制网，轰擂金刚猩则通过青草场地与击掌奇袭提供续航、控场与补盲（烈咬陆鲨携带跺脚、轰擂金刚猩携带十万马力，避免被己方青草场地削弱地面输出）。",
+      "team": [
+        {
+          "species": "Regidrago",
+          "slug": "regidrago",
+          "isMega": false,
+          "item": "Dragon Fang",
+          "ability": "Dragon's Maw",
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "spd": 2,
+            "spe": 32
+          },
+          "moves": [
+            "Dragon Energy",
+            "Protect",
+            "Earth Power",
+            "Draco Meteor"
+          ],
+          "types": [
+            14
+          ],
+          "note": "队伍的核心特攻范围输出手。放弃讲究道具改带龙之牙，在维持龙属性爆发力的同时保留守住的灵活度，配合风妖精顺风或轰擂金刚猩击掌奇袭稳健输出。内敛满特攻（167）可借巨龙威能与流星群强行突破，大地之力针对惧怕龙系的钢属性目标，与喷火龙Y/席多蓝恩火系输出形成互补。"
+        },
+        {
+          "species": "Heatran",
+          "slug": "heatran",
+          "isMega": false,
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "evs": {
+            "hp": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Earth Power",
+            "Flash Cannon"
+          ],
+          "types": [
+            1,
+            16
+          ],
+          "note": "晴天体系的重装火/钢支点。抗地果（腰木果）搭配轰擂金刚猩的青草场地大幅减轻地面弱点压力，使其站场十分稳固；引火特性既能联防对手火招，在己方超级喷火龙Y或风妖精大晴天加持下，满特攻（200）热风伤害极为夸张。大地之力打同类与电系，加农光炮处理妖精与岩石目标。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Sunny Day",
+            "Protect"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "队伍的控速与天气调度核心。恶作剧之心搭配气势披带保证开出顺风，让一众内敛输出手抢先出手；特别携带先制大晴天，不仅能在不选出喷火龙Y时强化席多蓝恩，还能反抢雨天队或沙暴队的天气优势。月亮之力补充输出，守住防备先制集火。"
+        },
+        {
+          "species": "Garchomp",
+          "slug": "garchomp",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 6,
+            "atk": 28,
+            "spe": 32
+          },
+          "moves": [
+            "Stomping Tantrum",
+            "Dragon Claw",
+            "Earthquake",
+            "Protect"
+          ],
+          "types": [
+            14,
+            8
+          ],
+          "note": "队伍的高速物理突破手。189 HP 为经典的生命宝珠 10n-1 反伤优化实数，爽朗满速（169）压制中高速对位。地震可与超级喷火龙Y形成无伤配合，同时额外携带不受青草场地减半影响的跺脚，确保与轰擂金刚猩同场时依然具备稳定的单体地面爆发，龙爪处理龙属性内战。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "def": 18,
+            "spa": 15,
+            "spe": 17
+          },
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Solar Beam",
+            "Weather Ball"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的超级进化核心与晴天发动器。进化后凭借日照特性大幅强化热风与晴天 100 威力火系气象球，再用日光束反制水、地面与岩石威胁。能力点兼顾了相当扎实的物耐耐久（169 HP / 116 防御），137 速度恰好超过满速内敛赛富豪（136）与雷吉铎拉戈（132），在顺风下也足够快。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "evs": {
+            "hp": 31,
+            "atk": 15,
+            "spd": 20
+          },
+          "moves": [
+            "Wood Hammer",
+            "High Horsepower",
+            "Fake Out",
+            "Grassy Glide"
+          ],
+          "types": [
+            4
+          ],
+          "note": "队伍的场地控制与轮转掩护核心。青草场地不仅能为席多蓝恩提供回复并减半敌方地震威力，还能配合奇迹种子进一步拉高木槌与先制青草滑梯的斩杀线；能力点着重投入 HP（206）与特防（110）提升综合站场能力，十万马力用来针对火/钢/电目标而不受青草场地削弱，击掌奇袭则为队友开顺风或强攻创造回合。"
+        }
+      ]
+    },
+    {
+      "player": "Danyul",
+      "tag": "Danyul_YT",
+      "tournament": "",
+      "placement": "",
+      "title": "超级米立龙 + 赛富豪双核强攻",
+      "date": "2026-12-03",
+      "codes": "AKAWUJAMVS",
+      "source": "manual",
+      "summary": "《Pokémon Champions》规则 M-D 以 10 连胜打上大师球段位的双打多核强攻构筑。队伍同时配置了「风妖精围攻 + 代拉基翁正义之心」爆发轴、「吃吼霸 + 超级米立龙（平挺姿势）」二阶段合体体系，以及作为核心收割手的讲究眼镜赛富豪与高耐久向超级喷火龙Y。顺风掩护下的内敛讲究眼镜赛富豪能凭借极高特攻倾泻淘金潮与暗影球摧毁敌阵；而一旦吃吼霸在消耗战中倒下，携带米立龙进化石的米立龙还可当场超级进化触发「特上（Special Order）」特攻 +1 完成残局接管。",
+      "team": [
+        {
+          "species": "Tatsugiri-Stretchy",
+          "slug": "mega-tatsugiri-stretchy",
+          "isMega": true,
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "megaAbilityEn": "Special Order",
+          "nature": "Modest",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Protect",
+            "Draco Meteor",
+            "Dragon Pulse",
+            "Muddy Water"
+          ],
+          "types": [
+            14,
+            2
+          ],
+          "note": "规则 M-D 新登场的超级进化核心（平挺姿势）。前期通过发号施令进入吃吼霸口中提供全能力 +2 与速度向的上菜加成；当吃吼霸退场后，米立龙可直接超级进化并触发全新特性「特上（Special Order）」，令本就内敛满特攻（189）的自身再获得特攻 +1，配合顺风以流星群、龙之波动与浊流打出二阶段收割。"
+        },
+        {
+          "species": "Dondozo",
+          "slug": "dondozo",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Protect",
+            "Wave Crash",
+            "Earthquake",
+            "Order Up"
+          ],
+          "types": [
+            2
+          ],
+          "note": "队伍的寿司合体主力。采用固执攻击与速度满配（注：游戏内面板仅投入了 32+32=64 点能力值，未点满最后 2 点），配合平挺姿势米立龙的上菜速度加成与顺风支援，力求超越多数中速威胁；波动冲、地震与上菜兼顾爆发与范围打击，吃剩的东西与守住保障续航。"
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "moves": [
+            "Protect",
+            "Moonblast",
+            "Beat Up",
+            "Tailwind"
+          ],
+          "types": [
+            4,
+            17
+          ],
+          "note": "队伍的控速与战术启动器。恶作剧之心搭配气势披带稳定开出顺风，全面赋能内敛讲究眼镜赛富豪、超级喷火龙Y、超级米立龙与吃吼霸；同时携带围攻直接联动代拉基翁的正义之心快速叠高物攻，月亮之力与守住保证常规对局价值。"
+        },
+        {
+          "species": "Terrakion",
+          "slug": "terrakion",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Justified",
+          "nature": "Jolly",
+          "evs": {
+            "hp": 1,
+            "atk": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Rock Slide",
+            "Poison Jab"
+          ],
+          "types": [
+            12,
+            6
+          ],
+          "note": "队伍的物理突破手与围攻轴核心。爽朗满速搭配生命宝珠，配合风妖精围攻触发正义之心后，近身战与岩崩拥有毁灭级打击力；第四招携带毒击专门针对草与妖精属性目标（如风妖精、轰擂金刚猩、超级沙奈朵等），守住用于规避双点集火。"
+        },
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Choice Specs",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "evs": {
+            "hp": 1,
+            "spa": 32,
+            "spd": 1,
+            "spe": 32
+          },
+          "moves": [
+            "Make It Rain",
+            "Flash Cannon",
+            "Shadow Ball",
+            "Thunderbolt"
+          ],
+          "types": [
+            16,
+            13
+          ],
+          "note": "作者重点称赞的队伍强力打手。内敛满特攻（203）搭配讲究眼镜与黄金之躯，在顺风掩护下凭借淘金潮、加农光炮与暗影球输出极具统治力；额外携带十万伏特用以精准点杀水属性盾牌（如对手的吃吼霸、美纳斯/水系联防）以及超级喷火龙Y等飞行目标。"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "megaAbilityEn": "Drought",
+          "nature": "Modest",
+          "evs": {
+            "hp": 28,
+            "def": 14,
+            "spa": 5,
+            "spe": 19
+          },
+          "moves": [
+            "Protect",
+            "Weather Ball",
+            "Heat Wave",
+            "Scorching Sands"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "note": "队伍的双 Mega 备选核心与晴天支点。能力点大幅向 HP（181）与防御（112）倾斜提升生存率，139 速度稳超常规中低速内敛打手并适配顺风。除日照强化热风与火系气象球外，放弃日光束改带热沙大地，专门应对规则 M-D 新解禁的席多蓝恩以及火/电/岩石属性对手，晴天也能顺便保护赛富豪与吃吼霸以外的队友。"
+        }
+      ]
+    },
+    {
+      "player": "Javier Varela",
+      "tag": "Javi",
+      "tournament": "Gdańsk Regional Championships",
+      "placement": "Champion",
+      "title": "Gdańsk 冠军",
+      "date": "2026-11-01",
+      "codes": "1V4XVBR3Y6",
+      "source": "vgchistory regional-gdansk-2027_board.json #1",
+      "team": [
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Shadow Ball",
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect"
+          ],
+          "types": [
+            16,
+            13
+          ]
+        },
+        {
+          "species": "Excadrill",
+          "slug": "excadrill",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Iron Head",
+            "Rock Slide",
+            "Protect"
+          ],
+          "types": [
+            8,
+            16
+          ]
+        },
+        {
+          "species": "Tyranitar",
+          "slug": "mega-tyranitar",
+          "isMega": true,
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "megaAbilityEn": "Sand Stream",
+          "nature": "Jolly",
+          "moves": [
+            "Rock Slide",
+            "Knock Off",
+            "Dragon Dance",
+            "Protect"
+          ],
+          "types": [
+            12,
+            15
+          ]
+        },
+        {
+          "species": "Staraptor",
+          "slug": "mega-staraptor",
+          "isMega": true,
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            6,
+            9
+          ],
+          "megaAbilityEn": "Contrary"
+        },
+        {
+          "species": "Sinistcha",
+          "slug": "sinistcha",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Strength Sap",
+            "Rage Powder",
+            "Protect"
+          ],
+          "types": [
+            4,
+            13
+          ]
+        },
+        {
+          "species": "Milotic",
+          "slug": "milotic",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Calm",
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Icy Wind",
+            "Protect"
+          ],
+          "types": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "player": "",
+      "tag": "",
+      "tournament": "",
+      "placement": "",
+      "title": "吃吼霸灭歌踩影队",
+      "date": "2026-12-03",
+      "codes": "",
+      "source": "manual",
+      "summary": "《Pokémon Champions》规则 M-D 双打娱乐向复合阴间构筑。队伍围绕三套战术模式展开：模式 1 以炽焰咆哮虎 / 轰擂金刚猩搭配（超级）耿鬼组成“踩影灭歌”抓人体系；模式 2 由耿鬼开局撒毒菱消耗，后排交由吃吼霸与平挺姿势米立龙合体组合压阵收尾，并利用极速吃吼霸与上菜的速度加成进一步放大先手压制力。吃吼霸原先配的地裂和哈欠在 Pokémon Champions 里学不到，已经换成了地震和波动冲——这两招 Pokémon Champions 可学，模式 3 由（超级）摔角鹰人对吃吼霸使用找伙伴传递无防守特性，这套地裂无限斩杀的思路在冠军里不成立。只能改成（地震 / 波动冲双本轴）",
+      "team": [
+        {
+          "species": "Hawlucha",
+          "slug": "mega-hawlucha",
+          "isMega": true,
+          "item": "Hawluchanite",
+          "ability": "Mold Breaker",
+          "megaAbilityEn": "No Guard",
+          "nature": "Jolly",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Brave Bird",
+            "Entrainment"
+          ],
+          "types": [
+            6,
+            9
+          ],
+          "note": "超级进化后获得无防守特性。通过先手对队友吃吼霸使用找伙伴，可将无防守特性传递给吃吼霸。但Pokemon champions中吃吼霸无地裂斩杀招式，故可换其他mega输出核心。"
+        },
+        {
+          "species": "Dondozo",
+          "slug": "dondozo",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Jolly",
+          "moves": [
+            "Protect",
+            "Order Up",
+            "Earthquake",
+            "Wave Crash"
+          ],
+          "types": [
+            2
+          ],
+          "note": "队伍的双重核心打手，承担模式 3（地震 / 波动冲双本轴）且上菜可额外提升速度，搭配爽朗性格能超越大量中低速敌手，配合吃剩的东西、守住与毒菱完成持久消耗与收尾。"
+        },
+        {
+          "species": "Tatsugiri-Stretchy",
+          "slug": "tatsugiri-stretchy",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Draco Meteor",
+            "Muddy Water",
+            "Helping Hand"
+          ],
+          "types": [
+            14,
+            2
+          ],
+          "note": "模式 3 后排“吃吼霸 & 米立龙”压阵收尾组合的关键成员（平挺姿势）。携带气势披带保证单卡站场容错率，胆小性格保证先手权。发号施令触发后可让吃吼霸全能力提升 2 级，且平挺姿势对应的上菜能额外赋予吃吼霸速度 +1，最大化配合爽朗吃吼霸的地震 / 波动冲先手压制。合体之外也可通过流星群、浊流输出，或使用帮助辅助队友。"
+        },
+        {
+          "species": "Gengar",
+          "slug": "mega-gengar",
+          "isMega": true,
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "megaAbilityEn": "Shadow Tag",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Toxic Spikes",
+            "Perish Song"
+          ],
+          "types": [
+            13,
+            7
+          ],
+          "note": "模式 2（踩影灭歌）与模式 3（毒菱消耗）的双栖核心。超级进化后获得踩影特性，在炽焰咆哮虎或轰擂金刚猩掩护下配合灭亡之歌与守住封锁换人，执行灭歌抓人体系；在模式 3 中则负责撒下毒菱进行场地消耗，为后排吃吼霸与米立龙合体压阵收尾铺垫血线优势。内敛性格补充暗影球的单点爆发。"
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "moves": [
+            "Protect",
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot"
+          ],
+          "types": [
+            1,
+            15
+          ],
+          "note": "重点服务于模式 2（踩影灭歌体系）的轮转支点。自大（+特防 -速度）性格搭配莲蒲果（抗斗果），在提升特耐的同时抵御高威胁格斗招式；击掌奇袭与威吓为超级耿鬼（以及模式 1 的超级摔角鹰人）争取关键行动回合，低速抛下狠话则负责稳定拖过灭歌回合或安全换上后排核心。"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Occa Berry",
+          "ability": "Grassy Surge",
+          "nature": "Sassy",
+          "moves": [
+            "Protect",
+            "Fake Out",
+            "Grassy Glide",
+            "U-turn"
+          ],
+          "types": [
+            4
+          ],
+          "note": "同样主要服务于模式 2（踩影灭歌体系）的场地控制与双击掌轮转核心。青草制造者铺设青草场地，为灭歌留场单位和后排吃吼霸提供每回合回复并覆盖对手场地；巧可果（抗火果）防止被火系爆发秒杀；自大（+特防 -速度）性格保证慢速急速折返安全调度核心上场，搭配守住、击掌奇袭与青草滑梯兼顾保活与残局收割。"
+        }
+      ]
+    },
+    {
+      "player": "Jude Lee",
+      "tag": "マギカウラ",
+      "tournament": "Gdańsk Regional Championships",
+      "placement": "Finalist",
+      "title": "Gdańsk 亚军",
+      "date": "2026-11-01",
+      "codes": "C8BN5AKEH8",
+      "source": "vgchistory regional-gdansk-2027_board.json #2",
+      "team": [
+        {
+          "species": "Garchomp",
+          "slug": "mega-garchomp",
+          "isMega": true,
+          "item": "Garchompite",
+          "ability": "Rough Skin",
+          "nature": "Adamant",
+          "moves": [
+            "Stomping Tantrum",
+            "Scale Shot",
+            "Protect",
+            "Rock Slide"
+          ],
+          "types": [
+            14,
+            8
+          ],
+          "megaAbilityEn": "Sand Force"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "moves": [
+            "Dire Claw",
+            "Fake Out",
+            "Coaching",
+            "Close Combat"
+          ],
+          "types": [
+            6,
+            7
+          ]
+        },
+        {
+          "species": "Floette",
+          "slug": "mega-floette",
+          "isMega": true,
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "moves": [
+            "Dazzling Gleam",
+            "Draining Kiss",
+            "Calm Mind",
+            "Protect"
+          ],
+          "types": [
+            17
+          ],
+          "megaAbilityEn": "Fairy Aura"
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "moves": [
+            "Flare Blitz",
+            "Fake Out",
+            "Parting Shot",
+            "Helping Hand"
+          ],
+          "types": [
+            1,
+            15
+          ]
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "High Horsepower",
+            "Fake Out",
+            "Grassy Glide"
+          ],
+          "types": [
+            4
+          ]
+        },
+        {
+          "species": "Kingambit",
+          "slug": "kingambit",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Swords Dance",
+            "Sucker Punch",
+            "Protect"
+          ],
+          "types": [
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Kyle Livinghouse",
+      "tag": "Animus",
+      "tournament": "Puebla Regional Championships",
+      "placement": "Champion",
+      "title": "Puebla 冠军",
+      "date": "2026-10-25",
+      "codes": "0QK4AB237U",
+      "source": "vgchistory regional-puebla-2027_board.json #1",
+      "team": [
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Rock Tomb",
+            "Protect"
+          ],
+          "types": [
+            6,
+            7
+          ]
+        },
+        {
+          "species": "Whimsicott",
+          "slug": "whimsicott",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Encore",
+            "Moonblast",
+            "Tailwind"
+          ],
+          "types": [
+            4,
+            17
+          ]
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "moves": [
+            "Weather Ball",
+            "Protect",
+            "Heat Wave",
+            "Solar Beam"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "megaAbilityEn": "Drought"
+        },
+        {
+          "species": "Kingambit",
+          "slug": "kingambit",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Sucker Punch",
+            "Iron Head",
+            "Kowtow Cleave",
+            "Low Kick"
+          ],
+          "types": [
+            15,
+            16
+          ]
+        },
+        {
+          "species": "Garchomp",
+          "slug": "garchomp",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "nature": "Jolly",
+          "moves": [
+            "Rock Slide",
+            "Earthquake",
+            "Dragon Claw",
+            "Protect"
+          ],
+          "types": [
+            14,
+            8
+          ]
+        },
+        {
+          "species": "Froslass",
+          "slug": "mega-froslass",
+          "isMega": true,
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Aurora Veil",
+            "Shadow Ball",
+            "Protect"
+          ],
+          "types": [
+            5,
+            13
+          ],
+          "megaAbilityEn": "Snow Warning"
+        }
+      ]
+    },
+    {
+      "player": "Eric Rios",
+      "tag": "Riopaser",
+      "tournament": "Frankfurt Regional Championships",
+      "placement": "Champion",
+      "title": "Frankfurt 冠军",
+      "date": "2026-09-26",
+      "codes": "9NNN3N8A4G",
+      "source": "vgchistory regional-frankfurt-2027_board.json #1",
+      "team": [
+        {
+          "species": "Gholdengo",
+          "slug": "gholdengo",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Nasty Plot",
+            "Make It Rain"
+          ],
+          "types": [
+            16,
+            13
+          ]
+        },
+        {
+          "species": "Volcarona",
+          "slug": "volcarona",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Flame Body",
+          "nature": "Timid",
+          "moves": [
+            "Overheat",
+            "Struggle Bug",
+            "Rage Powder",
+            "Tailwind"
+          ],
+          "types": [
+            11,
+            1
+          ]
+        },
+        {
+          "species": "Garchomp",
+          "slug": "mega-garchomp-z",
+          "isMega": true,
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Pulse",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "types": [
+            14
+          ],
+          "megaAbilityEn": "Levitate"
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "moves": [
+            "Parting Shot",
+            "Fake Out",
+            "Flare Blitz",
+            "Darkest Lariat"
+          ],
+          "types": [
+            1,
+            15
+          ]
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Wood Hammer",
+            "Fake Out",
+            "U-turn"
+          ],
+          "types": [
+            4
+          ]
+        },
+        {
+          "species": "Raichu",
+          "slug": "mega-raichu-y",
+          "isMega": true,
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            3
+          ],
+          "megaAbilityEn": "No Guard"
+        }
+      ]
+    },
+    {
+      "player": "Sebastian Liu Li",
+      "tag": "Apron",
+      "tournament": "Frankfurt Regional Championships",
+      "placement": "Finalist",
+      "title": "Frankfurt 亚军",
+      "date": "2026-09-26",
+      "codes": "VE6L0UD1B2",
+      "source": "vgchistory regional-frankfurt-2027_board.json #2",
+      "team": [
+        {
+          "species": "Farigiraf",
+          "slug": "farigiraf",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Sassy",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Helping Hand",
+            "Protect"
+          ],
+          "types": [
+            0,
+            10
+          ]
+        },
+        {
+          "species": "Garchomp",
+          "slug": "mega-garchomp-z",
+          "isMega": true,
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Flamethrower",
+            "Power Gem",
+            "Protect"
+          ],
+          "types": [
+            14
+          ],
+          "megaAbilityEn": "Levitate"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Gunk Shot",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            6,
+            7
+          ]
+        },
+        {
+          "species": "Torkoal",
+          "slug": "torkoal",
+          "isMega": false,
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "moves": [
+            "Eruption",
+            "Earth Power",
+            "Weather Ball",
+            "Protect"
+          ],
+          "types": [
+            1
+          ]
+        },
+        {
+          "species": "Sylveon",
+          "slug": "sylveon",
+          "isMega": false,
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Hyper Beam",
+            "Yawn",
+            "Detect"
+          ],
+          "types": [
+            17
+          ]
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "moves": [
+            "Flare Blitz",
+            "Darkest Lariat",
+            "Parting Shot",
+            "Fake Out"
+          ],
+          "types": [
+            1,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Kiran Singh",
+      "tag": "Mev Lad",
+      "tournament": "Brisbane Regional Championships",
+      "placement": "Champion",
+      "title": "Brisbane 冠军",
+      "date": "2026-09-26",
+      "codes": "TB0C85121Q",
+      "source": "vgchistory regional-brisbane-2027_board.json #1",
+      "team": [
+        {
+          "species": "Archaludon",
+          "slug": "archaludon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "nature": "Calm",
+          "moves": [
+            "Electro Shot",
+            "Flash Cannon",
+            "Dragon Pulse",
+            "Protect"
+          ],
+          "types": [
+            16,
+            14
+          ]
+        },
+        {
+          "species": "Pelipper",
+          "slug": "pelipper",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "nature": "Bold",
+          "moves": [
+            "Hurricane",
+            "Weather Ball",
+            "Tailwind",
+            "Wide Guard"
+          ],
+          "types": [
+            2,
+            9
+          ]
+        },
+        {
+          "species": "Grimmsnarl",
+          "slug": "grimmsnarl",
+          "isMega": false,
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "nature": "Sassy",
+          "moves": [
+            "Spirit Break",
+            "Light Screen",
+            "Reflect",
+            "Parting Shot"
+          ],
+          "types": [
+            15,
+            17
+          ]
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Hurricane",
+            "Protect"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "megaAbilityEn": "Drought"
+        },
+        {
+          "species": "Garchomp",
+          "slug": "mega-garchomp-z",
+          "isMega": true,
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "types": [
+            14
+          ],
+          "megaAbilityEn": "Levitate"
+        },
+        {
+          "species": "Venusaur",
+          "slug": "venusaur",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "nature": "Modest",
+          "moves": [
+            "Leaf Storm",
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Protect"
+          ],
+          "types": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Aditya Subramanian",
+      "tag": "ck49",
+      "tournament": "Baltimore Regional Championships",
+      "placement": "Finalist",
+      "title": "Baltimore 亚军",
+      "date": "2026-09-22",
+      "codes": "1PAN6UVF5B",
+      "source": "vgchistory regional-baltimore-2027_board.json #2",
+      "team": [
+        {
+          "species": "Golisopod",
+          "slug": "mega-golisopod",
+          "isMega": true,
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "moves": [
+            "Leech Life",
+            "Drill Run",
+            "Iron Head",
+            "Protect"
+          ],
+          "types": [
+            11,
+            16
+          ],
+          "megaAbilityEn": "Tough Claws"
+        },
+        {
+          "species": "Charizard",
+          "slug": "mega-charizard-y",
+          "isMega": true,
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Hurricane",
+            "Weather Ball",
+            "Protect"
+          ],
+          "types": [
+            1,
+            9
+          ],
+          "megaAbilityEn": "Drought"
+        },
+        {
+          "species": "Politoed",
+          "slug": "politoed",
+          "isMega": false,
+          "item": "Mystic Water",
+          "ability": "Drizzle",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Ice Beam",
+            "Weather Ball",
+            "Protect"
+          ],
+          "types": [
+            2
+          ]
+        },
+        {
+          "species": "Archaludon",
+          "slug": "archaludon",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "nature": "Bold",
+          "moves": [
+            "Dragon Pulse",
+            "Snarl",
+            "Electro Shot",
+            "Protect"
+          ],
+          "types": [
+            16,
+            14
+          ]
+        },
+        {
+          "species": "Grimmsnarl",
+          "slug": "grimmsnarl",
+          "isMega": false,
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "nature": "Sassy",
+          "moves": [
+            "Light Screen",
+            "Reflect",
+            "Parting Shot",
+            "Spirit Break"
+          ],
+          "types": [
+            15,
+            17
+          ]
+        },
+        {
+          "species": "Farigiraf",
+          "slug": "farigiraf",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Protect",
+            "Grass Knot"
+          ],
+          "types": [
+            0,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Oleksandr Polishchuk",
+      "tag": "M-rads",
+      "tournament": "Alpensee Tour #74",
+      "placement": "Champion",
+      "title": "Alpensee #74 冠军",
+      "date": "2026-09-10",
+      "codes": "7F8MM0LD1F",
+      "source": "limitless 6a7f315b5a30714095570103",
+      "team": [
+        {
+          "species": "Gengar",
+          "slug": "mega-gengar",
+          "isMega": true,
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "nature": "Modest",
+          "moves": [
+            "Perish Song",
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Protect"
+          ],
+          "types": [
+            13,
+            7
+          ],
+          "megaAbilityEn": "Shadow Tag"
+        },
+        {
+          "species": "Snorlax",
+          "slug": "snorlax",
+          "isMega": false,
+          "item": "Leftovers",
+          "ability": "Thick Fat",
+          "nature": "Relaxed",
+          "moves": [
+            "Yawn",
+            "Encore",
+            "Fissure",
+            "Protect"
+          ],
+          "types": [
+            0
+          ]
+        },
+        {
+          "species": "Incineroar",
+          "slug": "incineroar",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Relaxed",
+          "moves": [
+            "Flare Blitz",
+            "Parting Shot",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            1,
+            15
+          ]
+        },
+        {
+          "species": "Scrafty",
+          "slug": "scrafty",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "moves": [
+            "Close Combat",
+            "Knock Off",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            15,
+            6
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "slug": "dragonite",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Inner Focus",
+          "nature": "Adamant",
+          "moves": [
+            "Dragon Claw",
+            "Low Kick",
+            "Extreme Speed",
+            "Protect"
+          ],
+          "types": [
+            14,
+            9
+          ]
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Eject Button",
+          "ability": "Grassy Surge",
+          "nature": "Sassy",
+          "moves": [
+            "Grassy Glide",
+            "U-turn",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "player": "Ryan Loseto",
+      "tag": "SableyeVGC",
+      "tournament": "r/VGC Regulation M-C Kickoff Cup",
+      "placement": "Champion",
+      "title": "r/VGC M-C 冠军",
+      "date": "2026-09-09",
+      "codes": "U7C92RMPRT",
+      "source": "limitless 6aa00639a4272c53be64abbd",
+      "team": [
+        {
+          "species": "Salamence",
+          "slug": "mega-salamence",
+          "isMega": true,
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "moves": [
+            "Hyper Voice",
+            "Double-Edge",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            14,
+            9
+          ],
+          "megaAbilityEn": "Aerilate"
+        },
+        {
+          "species": "Rillaboom",
+          "slug": "rillaboom",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn",
+            "Fake Out"
+          ],
+          "types": [
+            4
+          ]
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Fake Out",
+            "Protect"
+          ],
+          "types": [
+            6,
+            7
+          ]
+        },
+        {
+          "species": "Hisuian Arcanine",
+          "slug": "arcanine-hisui",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Rock Head",
+          "nature": "Jolly",
+          "moves": [
+            "Flare Blitz",
+            "Head Smash",
+            "Extreme Speed",
+            "Protect"
+          ],
+          "types": [
+            1,
+            12
+          ]
+        },
+        {
+          "species": "Kingambit",
+          "slug": "kingambit",
+          "isMega": false,
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Iron Head",
+            "Low Kick",
+            "Sucker Punch"
+          ],
+          "types": [
+            15,
+            16
+          ]
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion",
+          "isMega": false,
+          "item": "Mystic Water",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "moves": [
+            "Wave Crash",
+            "Last Respects",
+            "Aqua Jet",
+            "Protect"
+          ],
+          "types": [
+            2,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "player": "doardo Ghirardello",
+      "tag": "Ghira",
+      "tournament": "",
+      "placement": "",
+      "title": "双打 12连胜1800+",
+      "date": "2026-11-30",
+      "codes": "9CD16CVMB9",
+      "source": "manual",
+      "team": [
+        {
+          "species": "Absol",
+          "slug": "mega-absol-z",
+          "isMega": true,
+          "item": "Absolite Z",
+          "ability": "Justified",
+          "megaAbilityEn": "Sharpness",
+          "nature": "Jolly",
+          "moves": [
+            "暗袭要害",
+            "近身战",
+            "暗影爪",
+            "看穿"
+          ],
+          "types": [
+            15,
+            13
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "note": "队伍的核心明星成员，专门用于解决超能场地（Psyspam）内战。可一击击倒爱管侍，速度甚至超过携带讲究围巾的幽尾玄鱼。面对灭亡之歌队（Perish Trap）表现也很出色，即使攻击-1也能一击击倒几乎所有超级耿鬼。面对超级暴飞龙、喷火龙、花叶蒂及Big Six阵容时较为吃力。"
+        },
+        {
+          "species": "Indeedee",
+          "slug": "indeedee-female",
+          "isMega": false,
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "moves": [
+            "精神强念",
+            "帮助",
+            "看我嘛",
+            "戏法空间"
+          ],
+          "types": [
+            10,
+            0
+          ],
+          "evs": {
+            "hp": 32,
+            "def": 32,
+            "spd": 2
+          },
+          "note": "队伍的精神场地开启者与核心辅助，通过精神制造者提供场地支持并触发大狃拉的精神种子，携带凸凸头盔惩罚接触类物理攻击。可配合帮助、看我嘛掩护队友输出，并利用戏法空间控制对局速度。"
+        },
+        {
+          "species": "Armarouge",
+          "slug": "armarouge",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Weak Armor",
+          "nature": "Modest",
+          "moves": [
+            "铠农炮",
+            "广域战力",
+            "广域防守",
+            "守住"
+          ],
+          "types": [
+            1,
+            10
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "note": "超能场地核心范围输出手，满特攻与满速度配置搭配气势披带保证生存与反击。广域战力在精神场地下提供高额群体伤害，超能内战时可与阿勃梭鲁共同首发，用广域防守挡下沙奈朵的范围攻击。"
+        },
+        {
+          "species": "Floette",
+          "slug": "mega-floette",
+          "isMega": true,
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "megaAbilityEn": "Fairy Aura",
+          "nature": "Modest",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "破灭之光",
+            "守住"
+          ],
+          "types": [
+            17
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "note": "第二 Mega 核弹输出手，专门用于补足阿勃梭鲁面对超级暴飞龙、喷火龙、花叶蒂及 Big Six 阵容时的短板。内敛满特攻的破灭之光对铝钢桥龙可造成 99.4% - 117.7% 伤害（93.8% 概率一击击倒），在对抗雨天队时拥有极强毁灭力。"
+        },
+        {
+          "species": "Sneasler",
+          "slug": "sneasler",
+          "isMega": false,
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "近身战",
+            "击掌奇袭",
+            "克命爪",
+            "岩崩"
+          ],
+          "types": [
+            6,
+            7
+          ],
+          "evs": {
+            "hp": 9,
+            "atk": 10,
+            "def": 17,
+            "spd": 10,
+            "spe": 20
+          },
+          "note": "利用精神场地触发精神种子并发动轻装提速的快攻手，拥有击掌奇袭提供控场。主要帮助队伍处理炽焰咆哮虎、轰擂金刚猩与花叶蒂，并依靠岩崩有效打击喷火龙与火神蛾。"
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-male",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "moves": [
+            "扫墓",
+            "波动冲",
+            "水流喷射",
+            "守住"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "evs": {
+            "hp": 4,
+            "atk": 28,
+            "def": 8,
+            "spd": 5,
+            "spe": 21
+          },
+          "note": "后期清场与残局核心，携带生命宝珠配合适应力特性，即使在攻击-1的情况下也能顺利清理炽焰咆哮虎。在面对难以处理的超级水箭龟与盘蜷美纳斯时，需要重点依赖其在残局发挥作用。"
+        }
+      ],
+      "summary": "由 doardo Ghirardello（玩家名 Ghira）构建的《宝可梦 Champions》双打（VGC）双 Mega 精神场地（Psyspam）队伍。构筑最大亮点是携带阿勃梭鲁进化石Z的超级阿勃梭鲁Z，它完美解决了超能队内战与灭亡之歌队难题，能秒杀爱管侍与超级耿鬼并超车围巾幽尾玄鱼。另一只 Mega 位超级花叶蒂则专门针对雨天核心铝钢桥龙（破灭之光 93.8% 确一）及暴飞龙/喷火龙体系，弥补阿勃梭鲁对阵 Big Six 时的短板。后排搭配爱管侍开场辅助、碎裂铠甲气势披带红莲铠骑广域战力输出、精神种子轻装大狃拉控场，以及适应力生命宝珠幽尾玄鱼残局清场。全队仅惧怕超级水箭龟与盘蜷美纳斯，遇到时需围绕残局幽尾玄鱼运营取胜。",
+      "team_selection": {
+        "strategy": "双打（VGC）双 Mega 精神场地（Psyspam）体系。核心思路是根据对手阵容在超级阿勃梭鲁Z与超级花叶蒂之间灵活切换主攻手，配合爱管侍的精神场地掩护推进，由大狃拉处理草/火/妖精位，生命宝珠幽尾玄鱼负责残局收割。",
+        "leads": [
+          {
+            "pokemon": [
+              "超级阿勃梭鲁Z",
+              "爱管侍"
+            ],
+            "opponent": "沙暴队等常规阵容",
+            "reason": "利用阿勃梭鲁的高速与高爆发配合爱管侍掩护开局压制。"
+          },
+          {
+            "pokemon": [
+              "爱管侍",
+              "红莲铠骑"
+            ],
+            "opponent": "Big Six 体系与姆克鹰阵容",
+            "reason": "直接开启精神场地配合广域战力或戏法空间打出高额范围压制。"
+          },
+          {
+            "pokemon": [
+              "超级花叶蒂",
+              "爱管侍"
+            ],
+            "opponent": "暴飞龙/花叶蒂核心队或雨天队",
+            "reason": "内敛破灭之光对雨天核心铝钢桥龙拥有 93.8% 一击击倒率，且能正面压制龙/妖精核心。"
+          },
+          {
+            "pokemon": [
+              "超级阿勃梭鲁Z",
+              "红莲铠骑"
+            ],
+            "opponent": "超能场地（Psyspam）内战",
+            "reason": "阿勃梭鲁可直接一击击倒对方爱管侍，红莲铠骑使用广域防守防住对方沙奈朵的群体攻击。"
+          }
+        ],
+        "matchup_adjustments": [
+          {
+            "opponent": "超级暴飞龙 / 喷火龙 / 花叶蒂 / Big Six",
+            "pokemon": [
+              "超级花叶蒂",
+              "大狃拉"
+            ],
+            "reason": "阿勃梭鲁在这些对局中较难发挥，见到暴飞龙、喷火龙或花叶蒂时必带超级花叶蒂；大狃拉可用岩崩压制喷火龙与火神蛾。"
+          },
+          {
+            "opponent": "灭亡之歌队（Perish Trap）",
+            "pokemon": [
+              "超级阿勃梭鲁Z"
+            ],
+            "reason": "即使被威吓降低 1 级物攻，依然能一击击倒几乎所有配置的超级耿鬼。"
+          },
+          {
+            "opponent": "炽焰咆哮虎 / 轰擂金刚猩",
+            "pokemon": [
+              "大狃拉",
+              "幽尾玄鱼"
+            ],
+            "reason": "大狃拉可同时针对炽焰咆哮虎、轰擂金刚猩与花叶蒂；生命宝珠幽尾玄鱼即使在-1物攻下也能处理炽焰咆哮虎。"
+          },
+          {
+            "opponent": "超级水箭龟 / 盘蜷美纳斯（核心难点）",
+            "pokemon": [
+              "幽尾玄鱼"
+            ],
+            "reason": "全队仅有的两个真正棘手的对局，需要在残局阶段最大化利用生命宝珠适应力幽尾玄鱼的墓前招式与爆发力取胜。"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Jack G",
+      "tag": "Jack G",
+      "tournament": "",
+      "placement": "",
+      "title": "冠军级瞬时第26名",
+      "date": "2026-11-30",
+      "codes": "VTYNF6DN6K",
+      "source": "manual",
+      "team": [
+        {
+          "species": "Salamence",
+          "slug": "mega-salamence",
+          "isMega": true,
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "流星群",
+            "巨声",
+            "喷射火焰",
+            "守住"
+          ],
+          "types": [
+            14,
+            9
+          ],
+          "evs": {
+            "hp": 13,
+            "spa": 20,
+            "spd": 10,
+            "spe": 23
+          },
+          "megaAbilityEn": "Aerilate"
+        },
+        {
+          "species": "Tyranitar",
+          "slug": "mega-tyranitar",
+          "isMega": true,
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "megaAbilityEn": "Sand Stream",
+          "nature": "Jolly",
+          "moves": [
+            "岩崩",
+            "拍落",
+            "踢倒",
+            "守住"
+          ],
+          "types": [
+            12,
+            15
+          ],
+          "evs": {
+            "hp": 16,
+            "atk": 20,
+            "spe": 30
+          }
+        },
+        {
+          "species": "Excadrill",
+          "slug": "excadrill",
+          "isMega": false,
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Jolly",
+          "moves": [
+            "铁头",
+            "十万马力",
+            "岩石封锁",
+            "守住"
+          ],
+          "types": [
+            8,
+            16
+          ],
+          "evs": {
+            "atk": 32,
+            "def": 2,
+            "spe": 32
+          }
+        },
+        {
+          "species": "Basculegion",
+          "slug": "basculegion-female",
+          "isMega": false,
+          "item": "Mystic Water",
+          "ability": "Adaptability",
+          "nature": "Modest",
+          "moves": [
+            "浊流",
+            "暗影球",
+            "冰冻光束",
+            "守住"
+          ],
+          "types": [
+            2,
+            13
+          ],
+          "evs": {
+            "hp": 12,
+            "def": 10,
+            "spa": 11,
+            "spd": 12,
+            "spe": 21
+          }
+        },
+        {
+          "species": "Tsareena",
+          "slug": "tsareena",
+          "isMega": false,
+          "item": "Life Orb",
+          "ability": "Queenly Majesty",
+          "nature": "Jolly",
+          "moves": [
+            "强力鞭打",
+            "踢倒",
+            "急速折返",
+            "守住"
+          ],
+          "types": [
+            4
+          ],
+          "evs": {
+            "hp": 22,
+            "atk": 14,
+            "spd": 2,
+            "spe": 28
+          }
+        },
+        {
+          "species": "Corviknight",
+          "slug": "corviknight",
+          "isMega": false,
+          "item": "Sitrus Berry",
+          "ability": "Mirror Armor",
+          "nature": "Careful",
+          "moves": [
+            "勇鸟猛攻",
+            "健美",
+            "羽栖",
+            "顺风"
+          ],
+          "types": [
+            9,
+            16
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 26,
+            "spe": 8
+          }
+        }
+      ]
+    }
+  ]
+}
